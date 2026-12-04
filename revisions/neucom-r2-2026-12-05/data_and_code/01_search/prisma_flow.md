@@ -66,7 +66,7 @@ are the other-methods studies listed in
 
 The 140 reports retrieved but not assessed before the extraction freeze were
 assessed against I1-I5/E1-E7 with model assistance (Claude Opus 5.5) in
-December 2026; these decisions were not independently double-checked. The 115
+December 2026, and the first author reviewed and confirmed these decisions. The 115
 eligible reports are listed in `../02_screening/fulltext_audit_20261205.csv` and
 were not extracted or synthesized.
 
