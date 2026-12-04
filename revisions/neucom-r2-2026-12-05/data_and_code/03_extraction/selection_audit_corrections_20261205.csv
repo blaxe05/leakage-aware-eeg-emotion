@@ -1,0 +1,24 @@
+paper_id,dataset,action,detail
+EEG-0095,SEED,dropped duplicate row,duplicate of EEG-0173
+EEG-0095,SEED-IV,dropped duplicate row,duplicate of EEG-0173
+EEG-0111,SEED,dropped duplicate row,duplicate of EEG-0347
+EEG-0111,DEAP,dropped duplicate row,duplicate of EEG-0347
+EEG-0117,DEAP,metadata corrected,doi: NA -> 10.1007/s42452-026-08583-4 | url: not verified -> https://doi.org/10.1007/s42452-026-08583-4 | venue: (journal; venue to confirm) -> Discover Applied Sciences
+EEG-0118,DEAP,row reassigned,merged into EEG-0317 (same paper)
+EEG-0144,DEAP,metadata corrected,doi: 10.1016/j.asoc.2021.106954 -> 10.1016/j.asoc.2020.106954
+EEG-0144,DEAP,metadata corrected,doi: 10.1016/j.asoc.2021.106954 -> 10.1016/j.asoc.2020.106954
+EEG-0148,SEED,dropped duplicate row,duplicate of EEG-0047
+EEG-0148,DEAP,dropped duplicate row,duplicate of EEG-0047
+EEG-0161,SEED,metadata corrected,"venue: SSRN/arXiv 2408.10235 preprint, 2024 -> Biomedical Signal Processing and Control (2025); values extracted from arXiv 2408.10235v2 | doi: 10.2139/ssrn.4937543 -> 10.1016/j.bspc.2024.107337 | url: https://doi.org/10.2139/ssrn.4937543 -> https://doi.org/10.1016/j.bspc.2024.107337"
+EEG-0161,SEED-IV,metadata corrected,"venue: SSRN/arXiv 2408.10235 preprint, 2024 -> Biomedical Signal Processing and Control (2025); values extracted from arXiv 2408.10235v2 | doi: 10.2139/ssrn.4937543 -> 10.1016/j.bspc.2024.107337 | url: https://doi.org/10.2139/ssrn.4937543 -> https://doi.org/10.1016/j.bspc.2024.107337"
+EEG-0206,"custom (42 adults, audiovisual elicitation)",metadata corrected,authors: not verified -> Zeyu Ma | year: not verified -> 2026 | title: Emotion recognition based on the temporal patterns of EEG signals and ensemble learning -> Emotion recognition based on the temporal patterns of electroencephalogram signals and electrodermal response signals using the TRANSFORMER network | venue: not verified (OA Frontiers) -> Frontiers in Neuroscience 20:1835552 | doi: NA -> 10.3389/fnins.2026.1835552 | url: not verified -> https://doi.org/10.3389/fnins.2026.1835552
+EEG-0219,SEED,dropped duplicate row,duplicate of EEG-0008
+EEG-0219,SEED-IV,dropped duplicate row,duplicate of EEG-0008
+EEG-0282,SEED,removed (ineligible),I5 protocol not classifiable from the report (subject separation not described)
+EEG-0282,DEAP,removed (ineligible),I5 protocol not classifiable from the report (subject separation not described)
+EEG-0356,DEAP / SEED,removed (ineligible),E1 subject-dependent only (title and full text report subject-dependent evaluation; fails I2)
+EEG-0369,SEED,metadata corrected,"venue: SSRN preprint, 2024 (published venue unconfirmed) -> Neurocomputing 658:131767 (2025) | doi: 10.2139/ssrn.4979156 -> 10.1016/j.neucom.2025.131767 | url: https://doi.org/10.2139/ssrn.4979156 -> https://doi.org/10.1016/j.neucom.2025.131767"
+EEG-0369,SEED-IV,metadata corrected,"venue: SSRN preprint, 2024 (published venue unconfirmed) -> Neurocomputing 658:131767 (2025) | doi: 10.2139/ssrn.4979156 -> 10.1016/j.neucom.2025.131767 | url: https://doi.org/10.2139/ssrn.4979156 -> https://doi.org/10.1016/j.neucom.2025.131767"
+EEG-0369,DEAP,metadata corrected,"venue: SSRN preprint, 2024 (published venue unconfirmed) -> Neurocomputing 658:131767 (2025) | doi: 10.2139/ssrn.4979156 -> 10.1016/j.neucom.2025.131767 | url: https://doi.org/10.2139/ssrn.4979156 -> https://doi.org/10.1016/j.neucom.2025.131767"
+EEG-0377,SEED / SEED-IV,metadata corrected,"venue: SSRN preprint, 2023 (published venue unconfirmed) -> Knowledge-Based Systems (2023) | doi: 10.2139/ssrn.4420267 -> 10.1016/j.knosys.2023.111011 | url: https://doi.org/10.2139/ssrn.4420267 -> https://doi.org/10.1016/j.knosys.2023.111011"
+EEG-0443,SEED / SEED-IV / DEAP,metadata corrected,"venue: SSRN preprint, 2025 (published venue unconfirmed) -> Neurocomputing (2025) | doi: 10.2139/ssrn.5334457 -> 10.1016/j.neucom.2025.131715 | url: https://doi.org/10.2139/ssrn.5334457 -> https://doi.org/10.1016/j.neucom.2025.131715"

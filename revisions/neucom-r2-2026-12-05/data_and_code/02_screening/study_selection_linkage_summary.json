@@ -1,0 +1,44 @@
+{
+  "screening_stage_counts": {
+    "exclude": 130,
+    "include-candidate": 601,
+    "unclear-needs-fulltext": 46
+  },
+  "records_advanced_after_screening": 647,
+  "advanced_records_linked_to_active_corpus": 375,
+  "active_studies_linked_to_advanced_records": 375,
+  "advanced_records_without_included_link": 272,
+  "active_studies_linked_only_to_excluded_screening_records": [
+    "EEG-0054",
+    "EEG-0141",
+    "EEG-0220",
+    "EEG-0415"
+  ],
+  "active_studies_without_any_screening_link": [
+    "EEG-0003",
+    "EEG-0004",
+    "EEG-0009",
+    "EEG-0010",
+    "EEG-0011",
+    "EEG-0021",
+    "EEG-0022",
+    "EEG-0027",
+    "EEG-0030",
+    "EEG-0033",
+    "EEG-0043",
+    "EEG-0044",
+    "EEG-0045",
+    "EEG-0058",
+    "EEG-0071",
+    "EEG-0074",
+    "EEG-0078",
+    "EEG-0084"
+  ],
+  "narrative_rows_explicitly_abstract_verified_fulltext_pending": 3,
+  "narrative_studies_explicitly_abstract_verified_fulltext_pending": [
+    "EEG-0027",
+    "EEG-0044",
+    "EEG-0045"
+  ],
+  "retrieval_and_full_text_exclusion_totals": null
+}

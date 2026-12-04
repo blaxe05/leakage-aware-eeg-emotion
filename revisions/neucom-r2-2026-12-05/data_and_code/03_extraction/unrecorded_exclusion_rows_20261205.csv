@@ -1,0 +1,7 @@
+paper_id,study,citation,dataset,task,target_access_protocol,n_subjects,result_mean,result_sd,source_location
+EEG-0096,TD-DANN,"Liu et al., Sensors 26(3):1074 (2026), doi:10.3390/s26031074",SEED,3-class,transductive-UDA,15,89.45,5.87,"Abstract and Section 4; domain discriminator trained on unlabeled target-domain features (Sections 3.2-3.3)"
+EEG-0096,TD-DANN,"Liu et al., Sensors 26(3):1074 (2026), doi:10.3390/s26031074",SEED-IV,4-class,transductive-UDA,15,77.13,7.97,"Abstract and Section 4; same protocol as SEED"
+EEG-0041,DEPL,"Zhong and Yin, arXiv:2009.12525v2 (2021)",DEAP,arousal (binary),inductive/no-target,32,68.50,5.87,"Table V; leave-one-subject-out, no target data in training"
+EEG-0041,DEPL,"Zhong and Yin, arXiv:2009.12525v2 (2021)",DEAP,valence (binary),inductive/no-target,32,66.23,5.52,"Table V; leave-one-subject-out, no target data in training"
+EEG-0041,DEPL,"Zhong and Yin, arXiv:2009.12525v2 (2021)",MAHNOB-HCI,arousal (binary),inductive/no-target,24,73.27,6.77,"Table V; 24 of 30 participants with complete EEG"
+EEG-0041,DEPL,"Zhong and Yin, arXiv:2009.12525v2 (2021)",MAHNOB-HCI,valence (binary),inductive/no-target,24,70.25,5.54,"Table V; 24 of 30 participants with complete EEG"

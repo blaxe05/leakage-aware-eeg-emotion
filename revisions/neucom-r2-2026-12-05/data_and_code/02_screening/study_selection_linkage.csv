@@ -1,0 +1,778 @@
+record_id,doi,title,title_abstract_consensus_decision,title_abstract_consensus_reason,included_paper_id,link_basis
+SCR-0001,10.1002/adfm.202200457,Adhesive and Hydrophobic Bilayer Hydrogel Enabled On-Skin Biosensors for High-Fidelity Classifi,exclude,not-eeg,,
+SCR-0002,10.1002/ima.22670,Emotion identification by dynamic entropy and ensemble learning from electroencephalogram signa,include-candidate,EEG cross-subject emotion (journal),EEG-0395,DOI
+SCR-0003,10.1002/int.22551,Three-dimensional feature maps and convolutional neural network-based emotion recognition,exclude,subject-dependent-only,,
+SCR-0004,10.1002/jnm.70087,A Lightweight Network Based on Multi-Scale Convolutional Neural Network and Gated Transformer f,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0005,10.1007/s00521-014-1653-6,Learning to decode human emotions from event-related potentials,exclude,private-insufficient,,
+SCR-0006,10.1007/s00521-020-05670-4,A deep multi-source adaptation transfer network for cross-subject electroencephalogram emotion ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0007,10.1007/s00521-022-07643-1,Multi-domain fusion deep graph convolution neural network for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0008,10.1007/s00530-025-01894-3,Unsupervised subdomain adaptation framework guided by pseudo label for cross-subject and cross-,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0009,10.1007/s00530-026-02247-4,Subdomain adaptive feature enhancement via confidence-adjudicated dual-decision pseudo-labeling,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0010,10.1007/s10044-025-01501-1,Subject-independent multi-channel voting for EEG-based emotion recognition using wavelet scatte,include-candidate,EEG cross-subject emotion (journal),EEG-0170,DOI
+SCR-0011,10.1007/s10072-026-08835-6,Analysis of the generalization ability of graph neural networks in cross-subject EEG emotion re,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0012,10.1007/s10115-022-01762-w,An EEG-based subject-independent emotion recognition model using a differential-evolution-based,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0013,10.1007/s10472-019-09668-0,Deep learning models for brain machine interfaces,exclude,private-insufficient,,
+SCR-0014,10.1007/s10489-022-04366-7,EEG emotion recognition based on PLV-rich-club dynamic brain function network,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0015,10.1007/s10489-024-05976-z,A dual transfer learning method based on 3D-CNN and vision transformer for emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0016,10.1007/s10586-023-04133-4,Federated learning inspired privacy sensitive emotion recognition based on multi-modal physiolo,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0017,10.1007/s10916-019-1498-8,Recognizing Image Semantic Information Through Multi-Feature Fusion and  SSAE-Based Deep Networ,exclude,not-eeg,,
+SCR-0018,10.1007/s10916-026-02345-w,Bridging Neural Topology and Affective Computing: Graph Attention for EEG Emotion Recognition,exclude,non-primary-study,,
+SCR-0019,10.1007/s11042-023-16294-w,Investigation of human state classification via EEG signals elicited by emotional audio-visual ,exclude,private-insufficient,,
+SCR-0020,10.1007/s11042-023-17142-7,Temporal shift residual network for EEG-based emotion recognition: A 3D feature image sequence ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0021,10.1007/s11063-020-10322-8,"Spiking Neural Networks: Background, Recent Development and the NeuCube Architecture",exclude,non-primary-study,,
+SCR-0022,10.1007/s11227-022-05026-w,Emotion recognition framework using multiple modalities for an effective human-computer interac,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0023,10.1007/s11257-024-09424-y,A contrastive self-supervised learning method for source-free EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0024,10.1007/s11517-022-02686-x,Subject-independent EEG emotion recognition with hybrid spatio-temporal GRU-Conv architecture,include-candidate,EEG cross-subject emotion (journal),EEG-0440,DOI
+SCR-0025,10.1007/s11517-023-02956-2,Instance-representation transfer method based on joint distribution and deep adaptation for EEG,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0026,10.1007/s11517-024-03094-z,Semi-supervised bipartite graph construction with active EEG sample selection for emotion recog,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0027,10.1007/s11517-025-03384-0,Auxiliary classifier adversarial networks with maximum subdomain discrepancy for EEG-based emot,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0028,10.1007/s11517-025-03430-x,IF-MMCL: an individual focused network with multi-view and multi-modal contrastive learning for,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0029,10.1007/s11517-025-03479-8,Multi-source self-guided domain adaptation framework for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0030,10.1007/s11517-026-03543-x,Adaptive graph convolution domain adaptation network for cross-subject EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0031,10.1007/s11571-024-10092-2,Multiple-source distribution deep adaptive feature norm network for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0032,10.1007/s11571-024-10193-y,Multi-view domain adaption based multi-scale convolutional conditional invertible discriminator,exclude,subject-dependent-only,,
+SCR-0033,10.1007/s11571-025-10272-8,Conditional probabilistic-based domain adaptation for cross-subject EEG-based emotion recogniti,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0034,10.1007/s11571-025-10342-x,Mtfsfn: a multi-view time-frequency-space fusion network for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0035,10.1007/s11571-025-10372-5,Cross-modal alignment and fusion of EEG-visual based on mixed attention mechanism for emotion r,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0036,10.1007/s11571-025-10379-y,EEG emotion recognition across subjects based on deep feature aggregation and multi-source doma,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0037,10.1007/s11571-025-10394-z,SC-SDT: a framework with spectral convolution and spatial differential transformer for EEG-base,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0038,10.1007/s11571-025-10396-x,EEG emotion recognition based on hierarchical multi-scale graph neural networks,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0039,10.1007/s11571-026-10447-x,JDA-RSDB: a multimodal domain adaptation method for cross-session emotion recognition from EEG ,exclude,subject-dependent-only,,
+SCR-0040,10.1007/s11760-024-03533-2,Application of a multi-source multi-task weight adaptation framework for cross-domain EEG emoti,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0041,10.1007/s11760-025-03876-4,DDNet: a hybrid network based on deep adaptive multi-head attention and dynamic graph convoluti,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0042,10.1007/s11760-025-04124-5,A stackGNN model for human emotion recognition from EEGs signals,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0043,10.1007/s11760-025-04656-w,Joint Time-Frequency Wavelet Scattering Transform-Based Framework for Emotion Recognition Enhan,exclude,private-insufficient,,
+SCR-0044,10.1007/s11760-025-04819-9,MS-AGDA: A multi-source adaptive gating unsupervised domain adaptation for cross-subject and cr,include-candidate,EEG cross-subject emotion (journal),EEG-0108,DOI
+SCR-0045,10.1007/s11801-023-2207-x,Research on EEG emotion recognition based on CNN+BiLSTM+self-attention model,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0046,10.1007/s12559-019-09699-z,A Novel Approach for EEG Electrode Selection in Automated Emotion Recognition Based on Lagged P,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0047,10.1007/s12559-022-10016-4,Generator-based Domain Adaptation Method with Knowledge Free for Cross-subject EEG Emotion Reco,include-candidate,EEG cross-subject emotion (journal),EEG-0150,DOI
+SCR-0048,10.1007/s12559-022-10077-5,Accurate Emotion Recognition Utilizing Extracted EEG Sources as Graph Neural Network Nodes,exclude,private-insufficient,,
+SCR-0049,10.1007/s12559-023-10171-2,A Fuzzy Ensemble-Based Deep learning Model for EEG-Based Emotion Recognition,exclude,subject-dependent-only,,
+SCR-0050,10.1007/s12572-025-00411-z,Emotion recognition through integrated dual-channel EEG and peripheral physiological data,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0051,10.1007/s12652-020-02338-8,Subject independent emotion recognition system for people with facial deformity: an EEG based a,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0052,10.1007/s13042-021-01414-5,EEG-based Emotion Recognition with Feature Fusion Networks,include-candidate,EEG cross-subject emotion (journal),EEG-0392,DOI
+SCR-0053,10.1007/s13042-023-01964-w,CoDF-Net: coordinated-representation decision fusion network for emotion recognition with EEG a,exclude,non-english,,
+SCR-0054,10.1007/s13042-025-02822-7,Automated human emotion recognition from EEG signals using chaotic local binary pattern and ens,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0055,10.1007/s13246-019-00825-7,The potential of photoplethysmogram and galvanic skin response in emotion recognition using non,exclude,non-eeg,,
+SCR-0056,10.1007/s13534-023-00316-5,Sneaky emotions: impact of data partitions in affective computing experiments with brain-comput,include-candidate,EEG cross-subject emotion (journal),EEG-0171,DOI
+SCR-0057,10.1007/s13755-023-00226-x,STSNet: a novel spatio-temporal-spectral network for subject-independent EEG-based emotion reco,include-candidate,EEG cross-subject emotion (journal),EEG-0065,DOI
+SCR-0058,10.1007/s40998-024-00710-4,Enhancing Emotion Detection with Non-invasive Multi-Channel EEG and Hybrid Deep Learning Archit,exclude,insufficient-info,,
+SCR-0059,10.1007/s41870-024-02001-x,Decoding emotional patterns using NIG modeling of EEG signals in the CEEMDAN domain,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0060,10.1007/s42452-026-08583-4,Exploring principal component analysis and convolutional neural network (PCA-CNN) based archite,include-candidate,EEG cross-subject emotion (journal),EEG-0117,DOI
+SCR-0061,10.1007/s42486-025-00219-7,Music emotion interaction system based on brain-computer interface: a hybrid deep learning and ,exclude,private-insufficient,,
+SCR-0062,10.1007/s42486-026-00230-6,A multi-scale graph diffusion convolution method for EEG-based emotion recognition with tempora,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0063,10.1007/s42979-024-02762-z,A Resilient Overlay for Human Emotion Recognition Using Mixed Frameworks in Machine-Human Inter,exclude,private-insufficient,,
+SCR-0064,10.1007/s44163-026-00831-1,Emotion recognition intelligent system based on machine learning and clustering algorithm,include-candidate,EEG cross-subject emotion (journal),EEG-0147,DOI
+SCR-0065,10.1007/s44443-025-00076-5,Adaptive dual-graph learning joint feature selection for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0066,10.1007/s44443-025-00279-w,Research on dynamic domain adaptation selective ensemble algorithm for cross-subject EEG emotio,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0067,10.1007/s44443-025-00411-w,EmoDNCL plus : Dual-stream negative-sample-free contrastive learning with neurophysiological au,include-candidate,EEG cross-subject emotion (journal),EEG-0393,DOI
+SCR-0068,10.1007/s44443-025-00441-4,MEF-net: A generalized hybrid multi-entropy feature fusion neural network model for cross-subje,exclude,insufficient-info,EEG-0415,DOI
+SCR-0069,10.1016/j,"Multiple, not just Beta-Gamma, phase-amplitude couplings are associated with  Parkinson's disea",exclude,non-eeg,,
+SCR-0070,10.1016/j.aei.2024.102522,Light-weight residual convolution-based capsule network for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0071,10.1016/j.aei.2025.103744,A novel AI-driven EEG images emotion recognition generalized classification model for cross-sub,include-candidate,EEG cross-subject emotion (journal),EEG-0126,DOI
+SCR-0072,10.1016/j.aej.2025.09.013,MG-DA: Multi-branch graph convolution with domain adaptation for emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0154,DOI
+SCR-0073,10.1016/j.aej.2026.03.045,Cross-subject EEG emotion recognition using Riemannian Graph Transformers with Geodesic Adversa,include-candidate,EEG cross-subject emotion (journal),EEG-0135,DOI
+SCR-0074,10.1016/j.apacoust.2020.107840,A new approach to recognition of human emotions using brain signals and music stimuli,exclude,private-insufficient,,
+SCR-0075,10.1016/j.array.2026.100950,Integration of artificial intelligence and graph neural networks (GNN) for modeling human emoti,exclude,subject-dependent-only,,
+SCR-0076,10.1016/j.asoc.2020.106954,EEG emotion recognition using fusion model of graph convolutional neural networks and LSTM,include-candidate,EEG cross-subject emotion (journal),EEG-0144,DOI
+SCR-0077,10.1016/j.asoc.2024.111635,EEG emotion recognition based on the TimesNet fusion model,include-candidate,EEG cross-subject emotion (journal),EEG-0143,DOI
+SCR-0078,10.1016/j.asoc.2025.113478,"Advances in EEG-based emotion recognition: Challenges, methodologies, and future directions",exclude,non-primary-study,,
+SCR-0079,10.1016/j.asoc.2025.113659,Enhancing EEG-based individual-generic emotion recognition through invariant sparse patterns ex,exclude,subject-dependent-only,,
+SCR-0080,10.1016/j.asoc.2025.113958,A dual-branch self-supervised contrastive learning framework for emotion recognition based on t,include-candidate,EEG cross-subject emotion (journal),EEG-0125,DOI
+SCR-0081,10.1016/j.asoc.2026.114855,MGGL: A multi-grained graph learning model for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0156,DOI
+SCR-0082,10.1016/j.asoc.2026.115461,MetaAN: A meta-learned aligned network for cross-subject emotion recognition based on electroen,include-candidate,EEG cross-subject emotion (journal),EEG-0158,DOI
+SCR-0083,10.1016/j.bbe.2017.05.004,Development of a real time emotion classifier based on evoked EEG,exclude,private-insufficient,,
+SCR-0084,10.1016/j.brainresbull.2024.110901,MGFKD: A semi-supervised multi-source domain adaptation algorithm for cross-subject EEG emotion,include-candidate,EEG cross-subject emotion (journal),EEG-0155,DOI
+SCR-0085,10.1016/j.bspc.2020.101918,Emotion recognition using EEG phase space dynamics and Poincare intersections,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0086,10.1016/j.bspc.2021.102755,EEG based emotion detection using fourth order spectral moment and deep learning,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0087,10.1016/j.bspc.2021.103289,Calibration free meta learning based approach for subject independent EEG emotion recognition,exclude,no-subject-separation,EEG-0054,DOI
+SCR-0088,10.1016/j.bspc.2021.103361,Capsule neural networks on spatio-temporal EEG frames for cross-subject emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0129,DOI
+SCR-0089,10.1016/j.bspc.2021.103407,Deep BiLSTM neural network model for emotion detection using cross-dataset approach,exclude,cross-database only,,
+SCR-0090,10.1016/j.bspc.2022.103485,Learning DenseNet features from EEG based spectrograms for subject independent emotion recognit,exclude,no-subject-separation,,
+SCR-0091,10.1016/j.bspc.2022.103544,Recognition of emotional states using frequency effective connectivity maps through transfer le,include-candidate,EEG cross-subject emotion (journal),EEG-0165,DOI
+SCR-0092,10.1016/j.bspc.2022.103547,Subject independent emotion recognition using EEG signals employing attention driven neural net,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0093,10.1016/j.bspc.2022.103687,Multisource Wasserstein Adaptation Coding Network for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0119,DOI
+SCR-0094,10.1016/j.bspc.2022.103873,A deep subdomain associate adaptation network for cross-session and cross-subject EEG emotion r,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0095,10.1016/j.bspc.2022.104314,Similarity constraint style transfer mapping for emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0168,DOI
+SCR-0096,10.1016/j.bspc.2023.104741,EEG-based cross-subject emotion recognition using multi-source domain transfer learning,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0097,10.1016/j.bspc.2023.104783,EEG channel selection-based binary particle swarm optimization with recurrent convolutional aut,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0098,10.1016/j.bspc.2023.104806,Deep time-frequency features and semi-supervised dimension reduction for subject-independent em,exclude,subject-dependent-only,,
+SCR-0099,10.1016/j.bspc.2023.104894,Design of subject independent 3D VAD emotion detection system using EEG signals and machine lea,exclude,no-subject-separation,EEG-0141,DOI
+SCR-0100,10.1016/j.bspc.2023.104928,A deep learning approach for subject-dependent \& subject-independent emotion recognition using,exclude,no-subject-separation,,
+SCR-0101,10.1016/j.bspc.2023.104998,Multi-source domain adaptation with spatio-temporal feature extractor for EEG emotion recogniti,include-candidate,EEG cross-subject emotion (journal),EEG-0162,DOI
+SCR-0102,10.1016/j.bspc.2023.104999,STILN: A novel spatial-temporal information learning network for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0103,10.1016/j.bspc.2023.105136,A multi-task hybrid emotion recognition network based on EEG signals,exclude,no-subject-separation,,
+SCR-0104,10.1016/j.bspc.2023.105138,Learning a robust unified domain adaptation framework for cross-subject EEG-based emotion recog,include-candidate,EEG cross-subject emotion (journal),EEG-0153,DOI
+SCR-0105,10.1016/j.bspc.2023.105223,A Bi-Stream hybrid model with MLPBlocks and self-attention mechanism for EEG-based emotion reco,include-candidate,EEG cross-subject emotion (journal),EEG-0077,DOI
+SCR-0106,10.1016/j.bspc.2023.105875,A subject-independent portable emotion recognition system using synchrosqueezing wavelet transf,include-candidate,EEG cross-subject emotion (journal),EEG-0067,DOI
+SCR-0107,10.1016/j.bspc.2024.106249,AC-CfC: An attention-based convolutional closed-form continuous-time neural network for raw mul,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0108,10.1016/j.bspc.2024.106276,Exploring non-Euclidean relationships in EEG emotion recognition: A dynamic graph attention net,exclude,no-subject-separation,,
+SCR-0109,10.1016/j.bspc.2024.106323,FBN-TCN: Temporal convolutional neural network based on spatial domain fusion brain networks fo,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0110,10.1016/j.bspc.2024.106465,Knowledge distillation based lightweight domain adversarial neural network for electroencephalo,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0111,10.1016/j.bspc.2024.106553,Multimodal machine learning approach for emotion recognition using physiological signals,unclear-needs-fulltext,physiological signals; EEG inclusion unclear,,
+SCR-0112,10.1016/j.bspc.2024.106716,A novel multi-source contrastive learning approach for robust cross-subject emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0113,10.1016/j.bspc.2024.106912,FMLAN: A novel framework for cross-subject and cross-session EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0114,10.1016/j.bspc.2024.106953,MSS-JDA: Multi-Source Self-Selected Joint Domain Adaptation method based on cross-subject EEG e,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0115,10.1016/j.bspc.2024.106957,A convolution and attention-based conditional adversarial domain adaptation neural network for ,include-candidate,EEG cross-subject emotion (journal),EEG-0070,DOI
+SCR-0116,10.1016/j.bspc.2024.107337,Multi-source EEG emotion recognition via dynamic contrastive domain adaptation,include-candidate,EEG cross-subject emotion (journal),EEG-0161,DOI
+SCR-0117,10.1016/j.bspc.2024.107462,Emotion recognition based on EEG signals and face images,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0118,10.1016/j.bspc.2025.107511,Cross-subject emotion recognition with contrastive learning based on EEG signal correlations,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0119,10.1016/j.bspc.2025.107536,Multiple class transfer learning framework with source label adaptive correction for EEG emotio,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0120,10.1016/j.bspc.2025.107550,A coupling of common-private topological patterns learning approach for cross-subject emotion r,include-candidate,EEG cross-subject emotion (journal),EEG-0123,DOI
+SCR-0121,10.1016/j.bspc.2025.107622,Contrastive reinforced transfer learning for EEG-based emotion recognition with consideration o,include-candidate,EEG cross-subject emotion (journal),EEG-0132,DOI
+SCR-0122,10.1016/j.bspc.2025.108016,Multi-source domain separation adversarial domain adaptation for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0163,DOI
+SCR-0123,10.1016/j.bspc.2025.108231,Cross-subject emotion recognition by EEG driven spatio-temporal hybrid network based on domain ,include-candidate,EEG cross-subject emotion (journal),EEG-0137,DOI
+SCR-0124,10.1016/j.bspc.2025.108372,A contrastive learning model of attentional enhancement for EEG cross-subject emotion recogniti,include-candidate,EEG cross-subject emotion (journal),EEG-0122,DOI
+SCR-0125,10.1016/j.bspc.2025.108454,How EEG-based cross-subject driving emotion is recognized: A multi-source transfer manifold lea,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0126,10.1016/j.bspc.2025.108556,Graph Filtering-Based Multi-Granularity Spatial-Frequency Convolutional Attention Fusion Networ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0127,10.1016/j.bspc.2025.108629,EA-FUSION: A multimodal emotion recognition model using EEG and facial expression data,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0128,10.1016/j.bspc.2025.108865,Adaptive Threshold Local-Global learning for semi-supervised EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0128,DOI
+SCR-0129,10.1016/j.bspc.2025.108968,TSCANet: A temporal and spatial cross-averaged network for EEG-based momentary emotion recognit,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0130,10.1016/j.bspc.2026.109515,Multi-scale graph convolutional EEG emotion recognition method driven by dynamic channel state ,include-candidate,EEG cross-subject emotion (journal),EEG-0159,DOI
+SCR-0131,10.1016/j.bspc.2026.109591,An ensemble of CGAN and XGBoost for emotion recognition from EEG spectral features,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0132,10.1016/j.bspc.2026.109623,A dual-branch multiscale model based on Bi-Mamba for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0124,DOI
+SCR-0133,10.1016/j.bspc.2026.109669,Identifying relevant EEG features for personalized emotional videos: a cross-population analysi,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0134,10.1016/j.bspc.2026.109740,DDMGCN: Deep Dynamic Multi-Graph Convolutional Neural Network for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0139,DOI
+SCR-0135,10.1016/j.bspc.2026.109830,DIMER: EEG-based DNA-inspired multi-dimension feature emotion quantization recognition method,include-candidate,EEG cross-subject emotion (journal),EEG-0140,DOI
+SCR-0136,10.1016/j.bspc.2026.109856,"STPA-Net: integrating spatio-temporal convolutional, multi-scale feature pyramid, and multi-att",include-candidate,EEG cross-subject emotion (journal),,
+SCR-0137,10.1016/j.bspc.2026.109976,Learning unified brain region representation for cross-dataset EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0138,10.1016/j.bspc.2026.110077,Selective channel bypassing meets capsules: Efficient and robust EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0167,DOI
+SCR-0139,10.1016/j.bspc.2026.110140,An interpretable deep learning model for EEG emotion recognition using the Rashomon effect,include-candidate,EEG cross-subject emotion (journal),EEG-0114,DOI
+SCR-0140,10.1016/j.bspc.2026.110278,DSTFT: A dual path spatial-temporal fusion transformer for EEG emotion recognition based on att,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0141,10.1016/j.bspc.2026.110299,HEAT: Hierarchical Emotion Adaptation with Progressive Thresholding for EEG Emotion and Conscio,include-candidate,EEG cross-subject emotion (journal),EEG-0151,DOI
+SCR-0142,10.1016/j.bspc.2026.110302,AST-CLNet: EEG emotion recognition based on dual-branch adaptive graph convolution and contrast,include-candidate,EEG cross-subject emotion (journal),EEG-0127,DOI
+SCR-0143,10.1016/j.bspc.2026.110350,EEG-based emotion recognition using super-resolution superlet transform and self-attention conv,include-candidate,EEG cross-subject emotion (journal),EEG-0145,DOI
+SCR-0144,10.1016/j.bspc.2026.110501,Multi-view cross-modal contrastive representation learning with domain adaptation for multi-mod,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0145,10.1016/j.bspc.2026.110528,Cross-subject EEG emotion recognition based on dynamic spatiotemporal feature fusion with the D,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0146,10.1016/j.bspc.2026.110637,Multi-scale spatiotemporal feature coupling and adversarial domain adaptation for EEG emotion r,include-candidate,EEG cross-subject emotion (journal),EEG-0160,DOI
+SCR-0147,10.1016/j.bspc.2026.110816,ST-AlignNet: Semantic alignment with temporal saliency filtering for emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0093,DOI
+SCR-0148,10.1016/j.cogsys.2023.101152,A systematic literature review of emotion recognition using EEG signals,exclude,systematic literature review,,
+SCR-0149,10.1016/j.comcom.2020.10.004,Multi-reservoirs EEG signal feature sensing and recognition method based on generative adversar,unclear-needs-fulltext,construct/emotion not stated in title,EEG-0116,DOI
+SCR-0150,10.1016/j.compbiomed.2016.10.019,Unsupervised domain adaptation techniques based on auto-encoder for non-stationary EEG-based em,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0151,10.1016/j.compbiomed.2020.103875,Selecting transferrable neurophysiological features for inter-individual emotion recognition vi,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0152,10.1016/j.compbiomed.2021.104867,PrimePatNet87: Prime pattern and tunable q-factor wavelet transform techniques for automated ac,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0153,10.1016/j.compbiomed.2021.105048,An adversarial discriminative temporal convolutional network for EEG-based cross-domain emotion,include-candidate,EEG cross-subject emotion (journal),EEG-0059,DOI
+SCR-0154,10.1016/j.compbiomed.2021.105080,A novel ensemble learning method using multiple objective particle swarm optimization for subje,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0155,10.1016/j.compbiomed.2022.105327,EEG-based emotion charting for Parkinson's disease patients using Convolutional Recurrent Neura,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0156,10.1016/j.compbiomed.2022.105519,Cross-subject EEG emotion recognition combined with connectivity features and meta-transfer lea,include-candidate,EEG cross-subject emotion (journal),EEG-0134,DOI
+SCR-0157,10.1016/j.compbiomed.2022.106463,TC-Net: A Transformer Capsule Network for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0158,10.1016/j.compbiomed.2023.106860,Cross-subject EEG emotion recognition using multi-source domain manifold feature selection,include-candidate,EEG cross-subject emotion (journal),EEG-0136,DOI
+SCR-0159,10.1016/j.compbiomed.2023.107489,Wearable-based human flow experience recognition enhanced by transfer learning methods using em,exclude,subject-dependent-only,,
+SCR-0160,10.1016/j.compbiomed.2024.108445,Enhancing cross-subject EEG emotion recognition through multi-source manifold metric transfer l,include-candidate,EEG cross-subject emotion (journal),EEG-0149,DOI
+SCR-0161,10.1016/j.compbiomed.2024.108788,HiRENet: Novel convolutional neural network architecture using Hilbert-transformed and raw elec,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0162,10.1016/j.compbiomed.2024.108973,Temporal aware Mixed Attention-based Convolution and Transformer Network for cross-subject EEG ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0163,10.1016/j.compbiomed.2024.109394,Enhanced cross-dataset electroencephalogram-based emotion recognition using unsupervised domain,include-candidate,EEG cross-subject emotion (journal),EEG-0047,DOI
+SCR-0164,10.1016/j.compbiomed.2025.110036,Impact of sex differences on subject-independent EEG-based emotion recognition models,include-candidate,EEG cross-subject emotion (journal),EEG-0152,DOI
+SCR-0165,10.1016/j.dsp.2025.105761,Group sparse and super resolution time-frequency-based method for emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0166,10.1016/j.eij.2019.10.002,Employing PCA and t-statistical approach for feature extraction and classification of emotion f,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0167,10.1016/j.eij.2020.07.005,A 3D-convolutional neural network framework with ensemble learning techniques for multi-modal e,exclude,not-cross-subject,,
+SCR-0168,10.1016/j.engappai.2025.110004,Multimodal emotion recognition by fusing complementary patterns from central to peripheral neur,include-candidate,EEG cross-subject emotion (journal),EEG-0164,DOI
+SCR-0169,10.1016/j.engappai.2025.110654,Integration of neural networks in brain-computer interface applications: Research frontiers and,exclude,review: BCI research frontiers,,
+SCR-0170,10.1016/j.engappai.2025.112144,Electroencephalography-based emotion recognition using a dual-stream multi-scale spatiotemporal,include-candidate,EEG cross-subject emotion (journal),EEG-0146,DOI
+SCR-0171,10.1016/j.engappai.2025.112422,Resource-efficient cross-subject emotion recognition from electroencephalogram via spiking doma,include-candidate,EEG cross-subject emotion (journal),EEG-0166,DOI
+SCR-0172,10.1016/j.engappai.2026.115381,Prior knowledge-guided and unsupervised domain adaptation enhanced fine-tuning for electroencep,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0173,10.1016/j.eswa.2023.121889,Convolutional gated recurrent unit-driven multidimensional dynamic graph neural network for sub,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0174,10.1016/j.eswa.2024.124001,"EEG-eye movement based subject dependence, cross-subject, and cross-session emotion recognition",include-candidate,EEG cross-subject emotion (journal),,
+SCR-0175,10.1016/j.eswa.2024.125089,A radial basis deformable residual convolutional neural model embedded with local multi-modal f,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0176,10.1016/j.eswa.2024.126028,Domain adversarial learning with multiple adversarial tasks for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0142,DOI
+SCR-0177,10.1016/j.eswa.2024.126081,A bidirectional cross-modal transformer representation learning model for EEG-fNIRS multimodal ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0178,10.1016/j.eswa.2025.127348,Cross-dataset EEG emotion recognition based on pre-trained Vision Transformer considering emoti,include-candidate,EEG cross-subject emotion (journal),EEG-0053,DOI
+SCR-0179,10.1016/j.eswa.2025.127456,ChannelMix-based transformer and convolutional multi-view feature fusion network for unsupervis,include-candidate,EEG cross-subject emotion (journal),EEG-0374,DOI
+SCR-0180,10.1016/j.eswa.2025.129164,A novel data-free class incremental learning framework with adaptive sparse reasoning for EEG e,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0181,10.1016/j.eswa.2025.129222,Multi-view multi-scale adapter squeeze excitation network with domain generalization for cross-,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0182,10.1016/j.eswa.2025.129654,Dynamic collaborative evolutionary network: A novel spatio-temporal feature extraction framewor,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0183,10.1016/j.eswa.2025.129694,EEG emotion recognition through a domain-adversarial multi-feature fusion network,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0184,10.1016/j.eswa.2025.130843,SSAS: Cross-subject EEG-based emotion recognition through source selection with adversarial str,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0185,10.1016/j.eswa.2026.131229,Explainable spatial-temporal-spectral meta-learning for subject-independent EEG-based emotion r,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0186,10.1016/j.eswa.2026.132121,RA3-FDA: Resource-adaptive federated domain adaptation with dual heterogeneity awareness for EE,exclude,off-depression,,
+SCR-0187,10.1016/j.heliyon.2024.e31485,EEG-based emotion recognition systems; comprehensive study,exclude,comprehensive study/review,,
+SCR-0188,10.1016/j.heliyon.2025.e41767,Develop an emotion recognition system using jointly connectivity between electroencephalogram a,exclude,not-cross-subject,,
+SCR-0189,10.1016/j.ijpsycho.2014.07.014,Optimal set of EEG features for emotional state classification and trajectory visualization in ,include-candidate,EEG cross-subject emotion (journal),EEG-0423,DOI
+SCR-0190,10.1016/j.imu.2025.101728,Evaluating cultural impact on subject-independent EEG-based emotion recognition approaches,include-candidate,EEG cross-subject emotion (journal),EEG-0401,DOI
+SCR-0191,10.1016/j.inffus.2023.102156,Multi-view domain-adaptive representation learning for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0192,10.1016/j.inffus.2024.102338,Online multi-hypergraph fusion learning for cross-subject emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0193,10.1016/j.inffus.2025.102982,Application of transfer learning for biomedical signals: A comprehensive review of the last dec,exclude,comprehensive review (transfer learning),,
+SCR-0194,10.1016/j.inffus.2025.103368,Neurostressology: A systematic review of EEG-based automated mental stress perspectives,exclude,systematic review (mental stress),,
+SCR-0195,10.1016/j.inffus.2026.104329,ASAC-Net: A novel multimodal alignment-complementary fusion framework for EEG-fNIRS emotion rec,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0196,10.1016/j.ins.2022.07.121,EEG-based cross-subject emotion recognition using Fourier-Bessel series expansion based empiric,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0197,10.1016/j.ins.2024.121198,EEG emotion recognition using EEG-SWTNS neural network through EEG spectral image,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0198,10.1016/j.ipm.2026.104745,Hierarchical dynamic pattern analysis and adaptive fusion of multimodal physiological signals f,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0199,10.1016/j.ipm.2026.104939,MASSANet: Multiscale adaptive spectral-spatial dual-path attention network for motor imagery de,exclude,off-topic: motor imagery decoding,,
+SCR-0200,10.1016/j.jksuci.2019.11.003,Subject independent emotion recognition from EEG using VMD and deep learning,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0201,10.1016/j.jksuci.2020.10.007,IDEA: Intellect database for emotion analysis using EEG signal,include-candidate,EEG cross-subject emotion (journal),EEG-0407,DOI
+SCR-0202,10.1016/j.jksuci.2023.03.014,Orthogonal semi-supervised regression with adaptive label dragging for cross-session EEG emotio,include-candidate,EEG cross-subject emotion (journal),EEG-0424,DOI
+SCR-0203,10.1016/j.jneumeth.2023.109879,EEG rhythm based emotion recognition using multivariate decomposition and ensemble machine clas,include-candidate,EEG cross-subject emotion (journal),EEG-0389,DOI
+SCR-0204,10.1016/j.jneumeth.2023.109909,SIFIAE: An adaptive emotion recognition model with EEG feature-label inconsistency consideratio,include-candidate,EEG cross-subject emotion (journal),EEG-0434,DOI
+SCR-0205,10.1016/j.jneumeth.2023.109978,Joint domain symmetry and predictive balance for cross-dataset EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0410,DOI
+SCR-0206,10.1016/j.jneumeth.2024.110276,Cross-subject emotion recognition in brain-computer interface based on frequency band attention,include-candidate,EEG cross-subject emotion (journal),EEG-0378,DOI
+SCR-0207,10.1016/j.jneumeth.2024.110317,ST-SHAP: A hierarchical and explainable attention network for emotional EEG representation lear,include-candidate,EEG cross-subject emotion (journal),EEG-0435,DOI
+SCR-0208,10.1016/j.jneumeth.2024.110358,Emotion recognition based on EEG source signals and dynamic brain function network,include-candidate,EEG cross-subject emotion (journal),EEG-0396,DOI
+SCR-0209,10.1016/j.knosys.2022.109038,Affect recognition from scalp-EEG using channel-wise encoder networks coupled with geometric de,include-candidate,EEG cross-subject emotion (journal),EEG-0079,DOI
+SCR-0210,10.1016/j.knosys.2023.110372,EEG emotion recognition based on the attention mechanism and pre-trained convolution capsule ne,include-candidate,EEG cross-subject emotion (journal),EEG-0388,DOI
+SCR-0211,10.1016/j.knosys.2023.110756,MTLFuseNet: A novel emotion recognition model based on deep latent feature fusion of EEG signal,include-candidate,EEG cross-subject emotion (journal),EEG-0017,DOI
+SCR-0212,10.1016/j.knosys.2023.111011,Cross-subject EEG linear domain adaption based on batch normalization and depthwise convolution,include-candidate,EEG cross-subject emotion (journal),EEG-0377,DOI
+SCR-0213,10.1016/j.knosys.2023.111137,DA-CapsNet: A multi-branch capsule network based on adversarial domain adaption for cross-subje,include-candidate,EEG cross-subject emotion (journal),EEG-0379,DOI
+SCR-0214,10.1016/j.knosys.2023.111199,Functional connectivity-enhanced feature-grouped attention network for cross-subject EEG emotio,include-candidate,EEG cross-subject emotion (journal),EEG-0403,DOI
+SCR-0215,10.1016/j.knosys.2024.112587,Emotion recognition using cross-modal attention from EEG and facial expression,include-candidate,EEG cross-subject emotion (journal),EEG-0397,DOI
+SCR-0216,10.1016/j.knosys.2024.112599,MAS-DGAT-Net: A dynamic graph attention network with multibranch feature extraction and staged ,include-candidate,EEG cross-subject emotion (journal),EEG-0413,DOI
+SCR-0217,10.1016/j.knosys.2024.112669,Semi-supervised pairwise transfer learning based on multi-source domain adaptation: A case on E,include-candidate,EEG cross-subject emotion (journal),EEG-0436,DOI
+SCR-0218,10.1016/j.knosys.2024.112770,GCD-JFSE: Graph-based class-domain knowledge joint feature selection and ensemble learning for ,include-candidate,EEG cross-subject emotion (journal),EEG-0404,DOI
+SCR-0219,10.1016/j.knosys.2024.112826,The mitigation of heterogeneity in temporal scale among different cortical regions for EEG emot,include-candidate,EEG cross-subject emotion (journal),EEG-0442,DOI
+SCR-0220,10.1016/j.knosys.2025.113018,VAE-CapsNet: A common emotion information extractor for cross-subject emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0445,DOI
+SCR-0221,10.1016/j.knosys.2025.113238,Multi-modal supervised domain adaptation with a multi-level alignment strategy and consistent d,include-candidate,EEG cross-subject emotion (journal),EEG-0418,DOI
+SCR-0222,10.1016/j.knosys.2025.113368,Domain Adversarial Neural Network with Reliable Pseudo-labels Iteration for cross-subject EEG e,include-candidate,EEG cross-subject emotion (journal),EEG-0383,DOI
+SCR-0223,10.1016/j.knosys.2025.113613,LGDAAN-Nets: A local and global domain adversarial attention neural networks for EEG emotion re,include-candidate,EEG cross-subject emotion (journal),EEG-0412,DOI
+SCR-0224,10.1016/j.knosys.2025.113938,UMDA-DDSTGN: An unsupervised meta-domain adaptation method using dynamic directed spatial-tempo,include-candidate,EEG cross-subject emotion (journal),EEG-0444,DOI
+SCR-0225,10.1016/j.knosys.2025.114115,Spatiotemporal isomorphic cross-brain region interaction network for cross-subject EEG emotion ,include-candidate,EEG cross-subject emotion (journal),EEG-0438,DOI
+SCR-0226,10.1016/j.knosys.2025.114318,ProDG: A proxy-domain-guiding strategy for multi-source-free domain adaptation in EEG emotion r,include-candidate,EEG cross-subject emotion (journal),EEG-0428,DOI
+SCR-0227,10.1016/j.knosys.2025.114650,Fine-grained label propagation via density-based prototype matching for cross-subject EEG emoti,include-candidate,EEG cross-subject emotion (journal),EEG-0402,DOI
+SCR-0228,10.1016/j.knosys.2025.115092,IDFG: Information-Regularized Diversity-Fidelity Graph for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0408,DOI
+SCR-0229,10.1016/j.knosys.2026.115551,Estimating dynamical affective state via domain-to-modality level feature integration from eye ,include-candidate,EEG cross-subject emotion (journal),EEG-0400,DOI
+SCR-0230,10.1016/j.knosys.2026.116250,Deep learning-based emotion recognition using unimodal facial expressions or physiological sign,exclude,non-primary-study,,
+SCR-0231,10.1016/j.measurement.2019.107003,Dynamic entropy-based pattern learning to identify emotions from EEG signals across individuals,include-candidate,EEG cross-subject emotion (journal),EEG-0385,DOI
+SCR-0232,10.1016/j.measurement.2022.111724,Deep feature pyramid network for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0380,DOI
+SCR-0233,10.1016/j.measurement.2022.112379,TMLP plus SRDANN: A domain adaptation method for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0441,DOI
+SCR-0234,10.1016/j.mex.2025.103468,A comparative analysis of emotion recognition from EEG signals using temporal features and hype,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0235,10.1016/j.micpro.2020.103381,An EEG emotion recognition method based on transfer learning and echo state network for HilCPS,include-candidate,EEG cross-subject emotion (journal),EEG-0371,DOI
+SCR-0236,10.1016/j.neucom.2020.12.098,NeuroSense: Short-term emotion recognition and understanding based on spiking neural network mo,include-candidate,EEG cross-subject emotion (journal),EEG-0422,DOI
+SCR-0237,10.1016/j.neucom.2021.03.105,Differences first in asymmetric brain: A bi-hemisphere discrepancy convolutional neural network,include-candidate,EEG cross-subject emotion (journal),EEG-0382,DOI
+SCR-0238,10.1016/j.neucom.2021.05.064,Progressive low-rank subspace alignment based on semi-supervised joint domain adaption for pers,include-candidate,EEG cross-subject emotion (journal),EEG-0429,DOI
+SCR-0239,10.1016/j.neucom.2022.09.078,Cross-individual affective detection using EEG signals with audio-visual embedding,include-candidate,EEG cross-subject emotion (journal),EEG-0376,DOI
+SCR-0240,10.1016/j.neucom.2024.128354,Toward cross-subject and cross-session generalization in EEG-based emotion recognition: Systema,exclude,non-primary-study,,
+SCR-0241,10.1016/j.neucom.2024.128445,GNN-based multi-source domain prototype representation for cross-subject EEG emotion recognitio,include-candidate,EEG cross-subject emotion (journal),EEG-0405,DOI
+SCR-0242,10.1016/j.neucom.2024.129315,SEDA-EEG: A semi-supervised emotion recognition network with domain adaptation for cross-subjec,include-candidate,EEG cross-subject emotion (journal),EEG-0432,DOI
+SCR-0243,10.1016/j.neucom.2025.130254,Dual filtration subdomain adaptation network for cross-subject EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0384,DOI
+SCR-0244,10.1016/j.neucom.2025.131390,Parameter-efficient hierarchical spatio-temporal graph network with specialized label smoothing,include-candidate,EEG cross-subject emotion (journal),EEG-0427,DOI
+SCR-0245,10.1016/j.neucom.2025.131715,UDA-DDA: Unsupervised domain adaptation with dynamic distribution alignment network for emotion,include-candidate,EEG cross-subject emotion (journal),EEG-0443,DOI
+SCR-0246,10.1016/j.neucom.2025.131749,Dynamic sparse directed graph convolutional network with attention mechanisms for EEG emotion r,include-candidate,EEG cross-subject emotion (journal),EEG-0386,DOI
+SCR-0247,10.1016/j.neucom.2025.131767,A multi-branch electroencephalogram emotion recognition framework based on cross-subject or cro,include-candidate,EEG cross-subject emotion (journal),EEG-0369,DOI
+SCR-0248,10.1016/j.neucom.2025.132235,EEG-based fusion approaches in multimodal emotion recognition: An in-depth review,exclude,in-depth review,,
+SCR-0249,10.1016/j.neucom.2025.132368,FDDGNet: An information bottleneck-inspired feature disentanglement network for cross-subject E,include-candidate,EEG cross-subject emotion (journal),EEG-0063,DOI
+SCR-0250,10.1016/j.neucom.2026.132881,PL-DCP: A pairwise learning framework with domain and class prototypes for EEG emotion recognit,include-candidate,EEG cross-subject emotion (journal),EEG-0426,DOI
+SCR-0251,10.1016/j.neucom.2026.134158,Cross-subject EEG-based emotion recognition leveraging multi-source domain adaptation with curr,include-candidate,EEG cross-subject emotion (journal),EEG-0086,DOI
+SCR-0252,10.1016/j.neucom.2026.134162,Robust emotion recognition via bi-level self-supervised continual learning,include-candidate,EEG cross-subject emotion (journal),EEG-0430,DOI
+SCR-0253,10.1016/j.neunet.2023.03.039,A novel semi-supervised meta learning method for subject-transfer brain–computer interface,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0254,10.1016/j.neunet.2024.106617,Contrastive fine-grained domain adaptation network for EEG-based vigilance estimation,exclude,off-topic: vigilance estimation,,
+SCR-0255,10.1016/j.neunet.2024.106624,Emotion recognition using hierarchical spatial-temporal learning transformer from regional to g,include-candidate,EEG cross-subject emotion (journal),EEG-0398,DOI
+SCR-0256,10.1016/j.neunet.2024.106643,SFT-SGAT: A semi-supervised fine-tuning self-supervised graph attention network for emotion rec,include-candidate,EEG cross-subject emotion (journal),EEG-0433,DOI
+SCR-0257,10.1016/j.neunet.2024.106742,Multi-source Selective Graph Domain Adaptation Network for cross-subject EEG emotion recognitio,include-candidate,EEG cross-subject emotion (journal),EEG-0419,DOI
+SCR-0258,10.1016/j.neunet.2025.107363,Length Uncertainty-Aware Graph Contrastive Fusion Network for multimodal physiological signal e,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0259,10.1016/j.neunet.2025.107614,SASD-MCL: Semi-supervised alignment self-distillation with mixed contrastive learning for cross,include-candidate,EEG cross-subject emotion (journal),EEG-0431,DOI
+SCR-0260,10.1016/j.neunet.2025.108324,Cross-subject emotion recognition with loop adaptive adversarial transfer network,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0261,10.1016/j.neunet.2026.108676,A knowledge-driven self-supervised learning method for enhancing EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0368,DOI
+SCR-0262,10.1016/j.neunet.2026.109016,PDGCN: A progressive dual-branch graph convolution network for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0425,DOI
+SCR-0263,10.1016/j.neunet.2026.109022,Spike-hammer: An efficient spike-driven hybrid architecture for multi-modal emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0439,DOI
+SCR-0264,10.1016/j.neuri.2025.100219,Deep learning model for patient emotion recognition using EEG-tNIRS data,include-candidate,EEG cross-subject emotion (journal),EEG-0381,DOI
+SCR-0265,10.1016/j.neuropsychologia.2020.107506,Emotion recognition with convolutional neural network and EEG-based EFDMs,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0266,10.1016/j.neuroscience.2025.01.049,A temporal-spatial feature fusion network for emotion recognition with individual differences r,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0267,10.1016/j.patcog.2020.107626,A prototype-based SPD matrix network for domain adaptation EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0370,DOI
+SCR-0268,10.1016/j.patcog.2022.108833,Visual-to-EEG cross-modal knowledge distillation for continuous emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0446,DOI
+SCR-0269,10.1016/j.patcog.2025.112143,Hierarchical feature distillation model via dual-stage projections and graph embedding label pr,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0270,10.1016/j.patcog.2025.112775,EmoEEG: A transferable generalist framework for EEG emotion recognition via information bottlen,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0271,10.1016/j.patcog.2026.113626,Multi-scale cross-domain and class-wise kernel discriminative alignment for EEG-based emotion r,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0272,10.1016/j.physa.2022.127700,A Transformer based neural network for emotion recognition and visualizations of crucial EEG ch,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0273,10.1016/j.physbeh.2022.113847,An intelligent neuromarketing system for predicting consumers' future choice from electroenceph,exclude,off-topic: neuromarketing/consumer choice,,
+SCR-0274,10.1016/j.sleepe.2026.100137,Hybrid vision transformer–BiLSTM for EEG-based sleep apnea severity classification,exclude,off-topic: sleep apnea severity,,
+SCR-0275,10.1016/j.smhl.2021.100261,"EEG classification with spiking neural network: Smaller, better, more energy efficient",exclude,not-cross-subject,,
+SCR-0276,10.1016/j.smhl.2026.100650,Efficient composite stacked graph convolution architecture with improved black-hole optimizatio,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0277,10.1038/s41597-023-02650-w,A Large Finer-grained Affective Computing EEG Dataset,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0278,10.1038/s41597-025-05957-y,CIRE: A Chinese EEG Dataset for decoding speech intention modulated by prosodic  emotion.,exclude,not-eeg-emotion,,
+SCR-0279,10.1038/s41598-021-00812-7,EEG-based detection of emotional valence towards a reproducible measurement of emotions,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0280,10.1038/s41598-022-14217-7,Accurate emotion recognition using Bayesian model based EEG sources as dynamic graph convolutio,include-candidate,EEG cross-subject emotion (journal),EEG-0172,DOI
+SCR-0281,10.1038/s41598-024-70508-1,Evaluation of perceived urgency from single-trial EEG data elicited by upper-body vibration fee,exclude,off-topic: perceived urgency,,
+SCR-0282,10.1038/s41598-025-13289-5,Cross-subject EEG signals-based emotion recognition using contrastive learning,include-candidate,EEG cross-subject emotion (journal),EEG-0088,DOI
+SCR-0283,10.1038/s41598-025-98404-2,EmoTrans attention based emotion recognition using EEG signals and facial analysis with expert ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0284,10.1038/s41598-025-98623-7,SS-EMERGE - self-supervised enhancement for multidimension emotion recognition using GNNs for E,include-candidate,EEG cross-subject emotion (journal),EEG-0173,DOI
+SCR-0285,10.1038/s41598-026-39315-8,Video-dominant emotion recognition for portable EEG-based devices,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0286,10.1038/s41598-026-47622-3,On the prediction models for brain signal-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0287,10.1049/ccs2.12111,EF-CorrCA: A multi-modal EEG-fNIRS subject independent model to assess speech quality on brain ,exclude,off-topic: speech-quality assessment,,
+SCR-0288,10.1049/cit2.12174,Self-training maximum classifier discrepancy for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0289,10.1049/cit2.70056,TF-MEET: A Transferable Fusion Multi-Band Transformer for Cross-Session EEG Decoding,unclear-needs-fulltext,cross-session EEG decoding; construct unclear,,
+SCR-0290,10.1049/sfw2.12080,Self-attention Bi-RNN for developer emotion recognition based on EEG,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0291,10.1063/5,"Data collection, enhancement, and classification of functional near-infrared  spectroscopy moto",exclude,fNIRS motor study,,
+SCR-0292,10.1063/5.0098454,Cross-subject emotion recognition using visibility graph and genetic algorithm-based convolutio,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0293,10.1063/5.0231511,Dynamic domain adaptive EEG emotion recognition based on multi-source selection,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0294,10.1063/5.0258358,EEG-ConvoBLSTM: A novel hybrid model for efficient EEG signal classification,unclear-needs-fulltext,generic EEG classification,,
+SCR-0295,10.1080/0952813x.2023.2301367,A hybrid sequential forward channel selection method for enhancing EEG-Based emotion recognitio,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0296,10.1080/10255842.2022.2032682,Hybrid deep convolutional model-based emotion recognition using multiple physiological signals,exclude,private-insufficient,,
+SCR-0297,10.1080/10255842.2023.2286918,A fine-tuning deep residual convolutional neural network for emotion recognition based on frequ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0298,10.1080/10255842.2024.2417212,Multi-source domain transfer network based on subdomain adaptation and minimum class confusion ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0299,10.1080/10255842.2025.2605574,DAVG-ViT: a domain-adaptive Vision Transformer with GA-BiLSTM for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0300,10.1080/10447318.2023.2278926,EEG-Based Evaluation of Aesthetic Experience Using BiLSTM Network,unclear-needs-fulltext,aesthetic experience; borderline affective,,
+SCR-0301,10.1080/15368378.2025.2541792,Optimized node-level capsule graph neural network for subject-independent emotion recognition f,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0302,10.1088/1361-6579/ad2eb6,Cerebral asymmetry representation learning-based deep subdomain adaptation network for electroe,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0303,10.1088/1361-6579/ad5bbc,Joint low-rank tensor fusion and cross-modal attention for multimodal physiological signals bas,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0304,10.1088/1402-4896/ad5237,A novel semi-supervised deep learning method for enhancing discriminability and diversity in EE,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0305,10.1088/1741-2552/ac5c8d,Identifying similarities and differences in emotion recognition with EEG and eye movements amon,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0306,10.1088/1741-2552/ac6d7d,Spatial-temporal network for fine-grained-level emotion EEG recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0307,10.1088/1741-2552/ac7b4a,A novel channel selection scheme for olfactory EEG signal classification on Riemannian manifold,exclude,off-topic: olfactory EEG classification,,
+SCR-0308,10.1088/1741-2552/acae06,DAGAM: a domain adversarial graph attention model for subject-independent EEG-based emotion rec,include-candidate,EEG cross-subject emotion (journal),EEG-0035,DOI
+SCR-0309,10.1088/1741-2552/acb79e,Emotion recognition using spatial-temporal EEG features through convolutional graph attention n,include-candidate,EEG cross-subject emotion (journal),EEG-0399,DOI
+SCR-0310,10.1088/1741-2552/acbfe0,Confused or not: decoding brain activity and recognizing confusion in reasoning learning using ,exclude,off-topic: confusion detection,,
+SCR-0311,10.1088/1741-2552/ace07d,LSTM-enhanced multi-view dynamical emotion graph representation for EEG signal recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0312,10.1088/1741-2552/acfbf9,An ensemble deep-learning approach for single-trial EEG classification of vibration intensity,exclude,off-topic: vibration-intensity classification,,
+SCR-0313,10.1088/1741-2552/ad3c28,MSLTE: multiple self-supervised learning tasks for enhancing EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0314,10.1088/1741-2552/ad4743,FetchEEG: a hybrid approach combining feature extraction and temporal-channel joint attention f,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0315,10.1088/1741-2552/adb90c,Explainable multiscale temporal convolutional neural network model for sleep stage detection ba,exclude,off-topic: sleep-stage detection,,
+SCR-0316,10.1088/1741-2552/ae204c,P2CSL: cross-subject EEG classification by subspace class prototype-based progressive confident,unclear-needs-fulltext,generic cross-subject EEG classification,,
+SCR-0317,10.1088/1741-2552/ae70a9,HRGNN: hierarchical region-aware graph neural network for interpretable  EEG-Based emotion reco,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0318,10.1088/2057-1976/acf137,Decoding auditory-evoked response in affective states using wearable around-ear EEG system,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0319,10.1088/2057-1976/ae0e28,MEFD dataset and GCSFormer model: cross-subject emotion recognition based on multimodal physiol,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0320,10.1088/2057-1976/ae1dfd,BrainEmoNet: emotion recognition network based on brain function asymmetry,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0321,10.1088/2057-1976/ae395e,Dual pseudo-labeling based adversarial domain adaptation for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0322,10.1088/2057-1976/ae462d,A hybrid graph attention network with multi-dimensional features for enhanced EEG-based emotion,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0323,10.1088/2057-1976/ae711a,Subject-independent emotion recognition with EEG bispectral quadratic phase coupling features a,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0324,10.1093/cercor/bhae477,Crucial rhythms and subnetworks for emotion processing extracted by an interpretable deep learn,include-candidate,EEG cross-subject emotion (journal),EEG-0138,DOI
+SCR-0325,10.1093/comjnl/bxaf119,ECaps-GTR: optimizing spatiotemporal EEG emotion recognition via the augmented capsule-gated tr,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0326,10.1093/jcde/qwag005,Joint learning across multi-source datasets for multi-modal emotion recognition under missing m,include-candidate,EEG cross-subject emotion (journal),EEG-0411,DOI
+SCR-0327,10.1093/sleep/zsaf134,CAISR: achieving human-level performance in automated sleep analysis across all clinical sleep ,exclude,off-topic: automated sleep analysis,,
+SCR-0328,10.1098/rsos.201976,Personality first in emotion: a deep neural network based on electroencephalogram channel atten,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0329,10.1108/aci-03-2022-0080,Subject independent emotion recognition using EEG and physiological signals - a comparative stu,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0330,10.1109/access.2018.2876710,Favorite Video Classification Based on Multimodal Bidirectional LSTM,exclude,off-topic: favorite-video/preference,,
+SCR-0331,10.1109/access.2019.2936817,A Hierarchical Bidirectional GRU Model With Attention for EEG-Based Emotion Classification,include-candidate,EEG cross-subject emotion (journal),EEG-0215,DOI
+SCR-0332,10.1109/access.2019.2945059,Emotion Recognition and Dynamic Functional Connectivity Analysis Based on EEG,include-candidate,EEG cross-subject emotion (journal),EEG-0284,DOI
+SCR-0333,10.1109/access.2020.3023871,Cross-Subject Multimodal Emotion Recognition Based on Hybrid Fusion,include-candidate,EEG cross-subject emotion (journal),EEG-0251,DOI
+SCR-0334,10.1109/access.2020.3027429,Electroencephalogram-Based Preference Prediction Using Deep Transfer Learning,exclude,off-topic: preference prediction,,
+SCR-0335,10.1109/access.2020.3045225,Meta Learn on Constrained Transfer Learning for Low Resource Cross Subject EEG Classification,unclear-needs-fulltext,generic cross-subject EEG classification,,
+SCR-0336,10.1109/access.2022.3147461,Subject-Dependent Emotion Recognition System Based on Multidimensional Electroencephalographic ,exclude,subject-dependent-only,,
+SCR-0337,10.1109/access.2022.3193768,Deep Neural Network for Emotion Recognition Based on Meta-Transfer Learning,include-candidate,EEG cross-subject emotion (journal),EEG-0256,DOI
+SCR-0338,10.1109/access.2022.3231884,Diagnosis of Depression Based on Four-Stream Model of Bi-LSTM and CNN From Audio and Text Infor,exclude,"audio+text depression, no EEG",,
+SCR-0339,10.1109/access.2023.3270977,Domain-Adaptive Emotion Recognition Based on Horizontal Vertical Flow Representation of EEG Sig,include-candidate,EEG cross-subject emotion (journal),EEG-0121,DOI
+SCR-0340,10.1109/access.2023.3322294,Cross-Subject Channel Selection Using Modified Relief and Simplified CNN-Based Deep Learning fo,include-candidate,EEG cross-subject emotion (journal),EEG-0247,DOI
+SCR-0341,10.1109/access.2023.3326720,A Novel Small-Data Based Approach for Decoding Yes/No-Decisions of Locked-In Patients Using Gen,exclude,off-topic: locked-in yes/no decoding,,
+SCR-0342,10.1109/access.2024.3349552,MASTF-net: An EEG Emotion Recognition Network Based on Multi-Source Domain Adaptive Method Base,include-candidate,EEG cross-subject emotion (journal),EEG-0316,DOI
+SCR-0343,10.1109/access.2024.3375393,A Random Forest Weights and 4-Dimensional Convolutional Recurrent Neural Network for EEG Based ,include-candidate,EEG cross-subject emotion (journal),EEG-0223,DOI
+SCR-0344,10.1109/access.2024.3384303,Developing an EEG-Based Emotion Recognition Using Ensemble Deep Learning Methods and Fusion of ,include-candidate,EEG cross-subject emotion (journal),EEG-0259,DOI
+SCR-0345,10.1109/access.2024.3417525,Emotion Recognition in EEG Based on Multilevel Multidomain Feature Fusion,include-candidate,EEG cross-subject emotion (journal),EEG-0285,DOI
+SCR-0346,10.1109/access.2024.3452781,Modality- and Subject-Aware Emotion Recognition Using Knowledge Distillation,include-candidate,EEG cross-subject emotion (journal),EEG-0325,DOI
+SCR-0347,10.1109/access.2024.3454082,Domain-Invariant Adaptive Graph Regularized Label Propagation for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0264,DOI
+SCR-0348,10.1109/access.2024.3458833,Cross-Subject EEG-Based Emotion Recognition Using Deep Metric Learning and Adversarial Training,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0349,10.1109/access.2024.3497160,Emotion Recognition Method Using U-Net Neural Network With Multichannel EEG Features and Differ,exclude,not-cross-subject,,
+SCR-0350,10.1109/access.2024.3506157,Unveiling the Influence of Modeling Approach and Gender in Subject Independent Multimodal Emoti,include-candidate,EEG cross-subject emotion (journal),EEG-0365,DOI
+SCR-0351,10.1109/access.2024.3519297,Which Augmentation Should I Use? An Empirical Investigation of Augmentations for Self-Supervise,exclude,not-eeg-emotion,,
+SCR-0352,10.1109/access.2025.3530567,A Pre-Activation Residual Convolutional Network With Attention Modules for High-Resolution Segm,include-candidate,EEG cross-subject emotion (journal),EEG-0222,DOI
+SCR-0353,10.1109/access.2025.3536549,"Integrating Deep Metric Learning, Semi Supervised Learning, and Domain Adaptation for Cross-Dat",include-candidate,EEG cross-subject emotion (journal),EEG-0308,DOI
+SCR-0354,10.1109/access.2025.3540436,Adversarial Domain Adaptation-Based EEG Emotion Transfer Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0228,DOI
+SCR-0355,10.1109/access.2025.3561137,Attention-Driven Emotion Recognition in EEG: A Transformer-Based Approach With Cross-Dataset Fi,include-candidate,EEG cross-subject emotion (journal),EEG-0235,DOI
+SCR-0356,10.1109/access.2025.3563760,Deep Learning Model for Analyzing EEG Signal Analysis,unclear-needs-fulltext,vague title; construct unclear,,
+SCR-0357,10.1109/access.2025.3574515,Multi-Source Reinforced Selective Domain Adaptation for Cross-Subject and Cross-Session EEG-Bas,include-candidate,EEG cross-subject emotion (journal),EEG-0331,DOI
+SCR-0358,10.1109/access.2025.3584642,Mifu-ER: Modality Quality Index-Based Incremental Fusion for Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0324,DOI
+SCR-0359,10.1109/access.2025.3610918,EEG-Based Emotion Recognition: A Review and Emerging Paths,exclude,review and emerging paths,,
+SCR-0360,10.1109/access.2025.3635238,Hybrid Deep Learning–SDR Sensing Framework for Noninvasive Human Emotion Recognition in Harsh O,exclude,"SDR/RF sensing, not EEG",,
+SCR-0361,10.1109/access.2026.3660974,EEG-Based Four Level Fear Classification Using Graph Neural Network and LSTM Fusion Model: Comp,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0362,10.1109/access.2026.3680875,Lightweight Asymmetric Multimodal Fusion for Cross-Subject Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0313,DOI
+SCR-0363,10.1109/access.2026.3681521,Systematic Literature Review of Machine Learning Methods for Emotion Recognition Using EEG and ,exclude,systematic literature review,,
+SCR-0364,10.1109/access.2026.3692665,TS-CNN-LSTM: EEG-Based Emotion Recognition Across Mixed-Subject and Cross-Subject Protocols Usi,include-candidate,EEG cross-subject emotion (journal),EEG-0359,DOI
+SCR-0365,10.1109/jas.2022.105515,Multi-Modal Domain Adaptation Variational Autoencoder for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0328,DOI
+SCR-0366,10.1109/jbhi.2019.2934172,Constructing a Personalized Cross-Day EEG-Based Emotion-Classification Model Using Transfer Lea,include-candidate,EEG cross-subject emotion (journal),EEG-0244,DOI
+SCR-0367,10.1109/jbhi.2020.3032678,AsEmo: Automatic Approach for EEG-Based Multiple Emotional State Identification,include-candidate,EEG cross-subject emotion (journal),EEG-0234,DOI
+SCR-0368,10.1109/jbhi.2021.3049119,FLDNet: Frame-Level Distilling Neural Network for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0294,DOI
+SCR-0369,10.1109/jbhi.2022.3210158,Dynamic Domain Adaptation for Class-Aware Cross-Subject and Cross-Session EEG Emotion Recogniti,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0370,10.1109/jbhi.2022.3212475,A Novel Domain Adversarial Networks Based on 3D-LSTM and Local Domain Discriminator for Hearing,exclude,off-topic: hearing-related,EEG-0220,DOI
+SCR-0371,10.1109/jbhi.2022.3225089,Disentangled and Side-Aware Unsupervised Domain Adaptation for Cross-Dataset Subjective Tinnitu,exclude,off-topic: tinnitus,,
+SCR-0372,10.1109/jbhi.2023.3301993,SECT: A Method of Shifted EEG Channel Transformer for Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0347,DOI
+SCR-0373,10.1109/jbhi.2023.3307606,DAST: A Domain-Adaptive Learning Combining Spatio-Temporal Dynamic Attention for Electroencepha,include-candidate,EEG cross-subject emotion (journal),EEG-0252,DOI
+SCR-0374,10.1109/jbhi.2023.3311338,MS-FRAN: A Novel Multi-Source Domain Adaptation Method for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0321,DOI
+SCR-0375,10.1109/jbhi.2023.3315974,MLDA: Multi-Loss Domain Adaptor for Cross-Session and Cross-Emotion EEG-Based Individual Identi,exclude,off-topic: individual identification (biometric),,
+SCR-0376,10.1109/jbhi.2023.3318419,Multi-Resolution Wavelet Fractal Analysis and Subtask Training for Enhancing Few-Shot Noisy Bra,unclear-needs-fulltext,few-shot noisy BCI; construct unclear,,
+SCR-0377,10.1109/jbhi.2023.3335854,ST-SCGNN: A Spatio-Temporal Self-Constructing Graph Neural Network for Cross-Subject EEG-Based ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0378,10.1109/jbhi.2024.3360151,Generative Listener EEG for Speech Emotion Recognition Using Generative Adversarial Networks Wi,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0379,10.1109/jbhi.2024.3384816,Evolutionary Ensemble Learning for EEG-Based Cross-Subject Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0291,DOI
+SCR-0380,10.1109/jbhi.2024.3415163,Multi-Domain Based Dynamic Graph Representation Learning for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0326,DOI
+SCR-0381,10.1109/jbhi.2024.3487012,An On-Board Executable Multi-Feature Transfer-Enhanced Fusion Model for Three-Lead EEG Sensor-A,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0382,10.1109/jbhi.2025.3543729,REGEEG: A Regression-Based EEG Signal Processing in Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0346,DOI
+SCR-0383,10.1109/jbhi.2025.3570187,Bipartite Graph Adversarial Network for Subject-Independent Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0238,DOI
+SCR-0384,10.1109/jbhi.2025.3576088,Frequency-Aware Spatial-Temporal Attention Explainable Network for EEG Decoding,unclear-needs-fulltext,EEG decoding; construct unclear,,
+SCR-0385,10.1109/jbhi.2025.3580612,M3D: Manifold-Based Domain Adaptation With Dynamic Distribution for Non-Deep Transfer Learning ,include-candidate,EEG cross-subject emotion (journal),EEG-0315,DOI
+SCR-0386,10.1109/jbhi.2025.3597398,Multimodal Fusion of Behavioral and Physiological Signals for Enhanced Emotion Recognition via ,include-candidate,EEG cross-subject emotion (journal),EEG-0333,DOI
+SCR-0387,10.1109/jbhi.2025.3617788,LRCOMF: A Learn-Review-Challenge Online Meta Learning Framework for EEG Emotion Recognition Wit,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0388,10.1109/jbhi.2026.3663725,Subject-Adaptive EEG Decoding via Filter-Bank Neural Architecture Search for BCI Applications,unclear-needs-fulltext,subject-adaptive EEG decoding BCI; construct unclear,,
+SCR-0389,10.1109/jbhi.2026.3667946,MMSTG-Net: Multi-scale Spatiotemporal Graph Network with Cross-modal Contrastive Alignment for ,include-candidate,EEG cross-subject emotion (journal),EEG-0092,DOI
+SCR-0390,10.1109/jbhi.2026.3668381,CLDAE: A Two Stage EEG-based Emotion Recognition Framework Combining Contrastive Learning and D,include-candidate,EEG cross-subject emotion (journal),EEG-0240,DOI
+SCR-0391,10.1109/jbhi.2026.3672612,EEG-Based Emotion Recognition Using Multi-Axis Adapter Transformer,include-candidate,EEG cross-subject emotion (journal),EEG-0273,DOI
+SCR-0392,10.1109/jbhi.2026.3673733,Sub-band Embedding Based EEG Spatio-Temporal Activity Representation for Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0355,DOI
+SCR-0393,10.1109/jbhi.2026.3686008,BR-SFDA: A Source-Target Bidirectional Refined SFDA for Privacy Preserving EEG-based BCIs,unclear-needs-fulltext,source-free EEG BCIs; construct unclear,,
+SCR-0394,10.1109/jbhi.2026.3705860,DuA: Dual Attentive Transformer in Long-Term Continuous EEG Emotion Analysis,include-candidate,EEG cross-subject emotion (journal),EEG-0266,DOI
+SCR-0395,10.1109/jiot.2025.3650676,Subdomain Adaption Method for Cross-Domain Emotion Recognition and Clinical Consciousness Detec,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0396,10.1109/jproc.2012.2185009,Evolving Signal Processing for Brain–Computer Interfaces,exclude,review/tutorial (Proc IEEE),,
+SCR-0397,10.1109/jproc.2023.3277471,Affective Brain–Computer Interfaces (aBCIs): A Tutorial,exclude,tutorial (aBCI),,
+SCR-0398,10.1109/jsac.2020.3020677,Exploiting Transfer Learning for Emotion Recognition Under Cloud-Edge-Client Collaborations,include-candidate,EEG cross-subject emotion (journal),EEG-0293,DOI
+SCR-0399,10.1109/jsen.2018.2883497,Cross-Subject Emotion Recognition Using Flexible Analytic Wavelet Transform From EEG Signals,include-candidate,EEG cross-subject emotion (journal),EEG-0250,DOI
+SCR-0400,10.1109/jsen.2022.3144317,Transformers for EEG-Based Emotion Recognition: A Hierarchical Spatial Information Learning Mod,include-candidate,EEG cross-subject emotion (journal),EEG-0361,DOI
+SCR-0401,10.1109/jsen.2023.3335229,Emotion Recognition Using Wavelet Synchrosqueezing Transform Integrated With Ensemble Deep Lear,include-candidate,EEG cross-subject emotion (journal),EEG-0283,DOI
+SCR-0402,10.1109/jsen.2024.3358400,Emotion Recognition Based on Selected EEG Signals by Common Spatial Pattern,include-candidate,EEG cross-subject emotion (journal),EEG-0279,DOI
+SCR-0403,10.1109/jsen.2024.3390799,Dynamic Stream Selection Network for Subject-Independent EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0267,DOI
+SCR-0404,10.1109/jsen.2024.3492176,Real-Time EEG-Based Driver Drowsiness Detection Based on Convolutional Neural Network With Gumb,exclude,off-topic: driver drowsiness,,
+SCR-0405,10.1109/jsen.2025.3553489,Adversarial Adaptation Neural Networks With Class-Informed Discriminator for EEG Emotion Recogn,include-candidate,EEG cross-subject emotion (journal),EEG-0099,DOI
+SCR-0406,10.1109/jsen.2025.3587271,Hierarchical Transformer With Auxiliary Learning for Subject-Independent Respiration Emotion Re,exclude,respiration-signal based,,
+SCR-0407,10.1109/jsen.2025.3616343,"Enhancing EEG-Based Emotion Recognition Using Sparse Dynamic Graph CNN With ℓ2,1-Norm",include-candidate,EEG cross-subject emotion (journal),EEG-0289,DOI
+SCR-0408,10.1109/jsen.2025.3629291,Emotion Identification From Physiological Signals Using Iterative Filtering-Based Empirical Wav,include-candidate,EEG cross-subject emotion (journal),EEG-0278,DOI
+SCR-0409,10.1109/jsen.2025.3645085,Enhancing CNN-Based Motion Sickness Detection Using EEG Signals Weighted by Motion Sickness Dos,exclude,off-topic: motion sickness,,
+SCR-0410,10.1109/jsen.2026.3683246,An Interpretable Multiscale Temporal Residual Framework for Gender-Specific EEG-Based Emotion R,include-candidate,EEG cross-subject emotion (journal),EEG-0233,DOI
+SCR-0411,10.1109/lsens.2023.3307111,A Hierarchical Three-Dimensional MLP-Based Model for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0216,DOI
+SCR-0412,10.1109/lsens.2024.3486708,Automated Human Emotion Recognition System Using TQWT-Based EEG Subbands,include-candidate,EEG cross-subject emotion (journal),EEG-0236,DOI
+SCR-0413,10.1109/lsp.2020.2989663,"Custom Domain Adaptation: A New Method for Cross-Subject, EEG-Based Cognitive Load Recognition",exclude,off-topic: cognitive-load recognition,,
+SCR-0414,10.1109/lsp.2025.3584273,HIA-Net: Hierarchical Interactive Alignment Network for Multimodal Few-Shot Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0306,DOI
+SCR-0415,10.1109/lsp.2025.3592105,Mutual Information Disentanglement Based Domain Adaptation Model for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0336,DOI
+SCR-0416,10.1109/ojcs.2026.3653766,EMO-CARE: EEG Multi-Scale Temporal Modeling With Channel-Aware Feature Attention for Robust Sub,include-candidate,EEG cross-subject emotion (journal),EEG-0276,DOI
+SCR-0417,10.1109/taffc.2015.2496310,Subject-Independent Odor Pleasantness Classification Using Brain and Peripheral Signals,unclear-needs-fulltext,odor pleasantness; borderline affective,,
+SCR-0418,10.1109/taffc.2018.2817622,EEG Emotion Recognition Using Dynamical Graph Convolutional Neural Networks,include-candidate,EEG cross-subject emotion (journal),EEG-0005,DOI
+SCR-0419,10.1109/taffc.2018.2885474,A Bi-Hemisphere Domain Adversarial Neural Network Model for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0007,DOI
+SCR-0420,10.1109/taffc.2019.2901733,Prediction of Car Design Perception Using EEG and Gaze Patterns,exclude,off-topic: car-design perception,,
+SCR-0421,10.1109/taffc.2019.2916015,Utilizing Deep Learning Towards Multi-Modal Bio-Sensing and Vision-Based Affective Computing,include-candidate,EEG cross-subject emotion (journal),EEG-0366,DOI
+SCR-0422,10.1109/taffc.2019.2922912,From Regional to Global Brain: A Novel Hierarchical Spatial-Temporal Neural Network Model for E,include-candidate,EEG cross-subject emotion (journal),EEG-0296,DOI
+SCR-0423,10.1109/taffc.2020.2994159,EEG-Based Emotion Recognition Using Regularized Graph Neural Networks,include-candidate,EEG cross-subject emotion (journal),EEG-0002,DOI
+SCR-0424,10.1109/taffc.2020.3013711,An Efficient LSTM Network for Emotion Recognition From Multichannel EEG Signals,include-candidate,EEG cross-subject emotion (journal),EEG-0232,DOI
+SCR-0425,10.1109/taffc.2021.3137857,Personal-Zscore: Eliminating Individual Difference for EEG-Based Cross-Subject Emotion Recognit,include-candidate,EEG cross-subject emotion (journal),EEG-0341,DOI
+SCR-0426,10.1109/taffc.2022.3164516,Contrastive Learning of Subject-Invariant EEG Representations for Cross-Subject Emotion Recogni,include-candidate,EEG cross-subject emotion (journal),EEG-0020,DOI
+SCR-0427,10.1109/taffc.2022.3179717,EEG-Based Subject-Independent Emotion Recognition Using Gated Recurrent Unit and Minimum Class ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0428,10.1109/taffc.2022.3189222,Joint Feature Adaptation and Graph Adaptive Label Propagation for Cross-Subject Emotion Recogni,include-candidate,EEG cross-subject emotion (journal),EEG-0310,DOI
+SCR-0429,10.1109/taffc.2022.3199075,A Dual-Branch Dynamic Graph Convolution Based Adaptive TransFormer Feature Fusion Network for E,include-candidate,EEG cross-subject emotion (journal),EEG-0214,DOI
+SCR-0430,10.1109/taffc.2023.3288118,PR-PL: A Novel Prototypical Representation Based Pairwise Learning Framework for Emotion Recogn,include-candidate,EEG cross-subject emotion (journal),EEG-0340,DOI
+SCR-0431,10.1109/taffc.2023.3305982,An Affective Brain-Computer Interface Based on a Transfer Learning Method,include-candidate,EEG cross-subject emotion (journal),EEG-0229,DOI
+SCR-0432,10.1109/taffc.2023.3319397,Unsupervised Time-Aware Sampling Network With Deep Reinforcement Learning for EEG-Based Emotion,include-candidate,EEG cross-subject emotion (journal),EEG-0364,DOI
+SCR-0433,10.1109/taffc.2023.3326747,Chronic Stress Recognition Based on Time-Slot Analysis of Ambulatory Electrocardiogram and Tri-,exclude,ECG/accelerometer chronic stress,,
+SCR-0434,10.1109/taffc.2023.3336531,Emotion Recognition From Few-Channel EEG Signals by Integrating Deep Feature Aggregation and Tr,include-candidate,EEG cross-subject emotion (journal),EEG-0280,DOI
+SCR-0435,10.1109/taffc.2024.3349770,Gusa: Graph-Based Unsupervised Subdomain Adaptation for Cross-Subject EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0305,DOI
+SCR-0436,10.1109/taffc.2024.3357656,CFDA-CSF: A Multi-Modal Domain Adaptation Method for Cross-Subject Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0239,DOI
+SCR-0437,10.1109/taffc.2024.3371540,GDDN: Graph Domain Disentanglement Network for Generalizable EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0298,DOI
+SCR-0438,10.1109/taffc.2024.3392791,CiABL: Completeness-Induced Adaptative Broad Learning for Cross-Subject Emotion Recognition Wit,include-candidate,EEG cross-subject emotion (journal),EEG-0242,DOI
+SCR-0439,10.1109/taffc.2024.3394436,Spectral-Spatial Attention Alignment for Multi-Source Domain Adaptation in EEG-Based Emotion Re,include-candidate,EEG cross-subject emotion (journal),EEG-0354,DOI
+SCR-0440,10.1109/taffc.2024.3394873,Bridge Graph Attention Based Graph Convolution Network With Multi-Scale Transformer for EEG Emo,include-candidate,EEG cross-subject emotion (journal),EEG-0073,DOI
+SCR-0441,10.1109/taffc.2024.3409357,U-Shaped Distribution Guided Sign Language Emotion Recognition With Semantic and Movement Featu,exclude,sign-language movement features,,
+SCR-0442,10.1109/taffc.2024.3433470,Semi-Supervised Dual-Stream Self-Attentive Adversarial Graph Contrastive Learning for Cross-Sub,include-candidate,EEG cross-subject emotion (journal),EEG-0353,DOI
+SCR-0443,10.1109/taffc.2024.3433613,Grop: Graph Orthogonal Purification Network for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0304,DOI
+SCR-0444,10.1109/taffc.2024.3462603,Decoding Musical Neural Activity in Patients With Disorders of Consciousness Through Self-Super,exclude,off-topic: disorders of consciousness,,
+SCR-0445,10.1109/taffc.2024.3477302,The fNIRS-Based Emotion Recognition by Spatial Transformer and WGAN Data Augmentation Toward De,exclude,fNIRS-based emotion,,
+SCR-0446,10.1109/taffc.2024.3480355,Adaptive Domain Alignment Neural Networks for Cross-Domain EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0227,DOI
+SCR-0447,10.1109/taffc.2024.3485057,SEED-VII: A Multimodal Dataset of Six Basic Emotions With Continuous Labels for Emotion Recogni,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0448,10.1109/taffc.2024.3497897,EEG-Based Cross-Subject Emotion Recognition Using Sparse Bayesian Learning With Enhanced Covari,include-candidate,EEG cross-subject emotion (journal),EEG-0272,DOI
+SCR-0449,10.1109/taffc.2024.3514635,Enhancing EEG-Based Cross-Subject Emotion Recognition via Adaptive Source Joint Domain Adaptati,include-candidate,EEG cross-subject emotion (journal),EEG-0060,DOI
+SCR-0450,10.1109/taffc.2024.3515457,Major Depressive Disorder Detection Using Graph Domain Adaptation With Global Message-Passing B,exclude,off-topic: MDD detection,,
+SCR-0451,10.1109/taffc.2025.3527459,TFAGL: A Novel Agent Graph Learning Method Using Time-Frequency EEG for Major Depressive Disord,exclude,off-topic: MDD detection,,
+SCR-0452,10.1109/taffc.2025.3535542,Multi-Scale Hyperbolic Contrastive Learning for Cross-Subject EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0089,DOI
+SCR-0453,10.1109/taffc.2025.3554399,Multi-Modal Cross-Subject Emotion Feature Alignment and Recognition With EEG and Eye Movements,include-candidate,EEG cross-subject emotion (journal),EEG-0327,DOI
+SCR-0454,10.1109/taffc.2025.3555433,UA-DAAN: An Uncertainty-Aware Dynamic Adversarial Adaptation Network for EEG-Based Depression R,exclude,off-topic: depression recognition,,
+SCR-0455,10.1109/taffc.2025.3555439,Enhancing Cross-Dataset EEG Emotion Recognition: A Novel Approach With Emotional EEG Style Tran,include-candidate,EEG cross-subject emotion (journal),EEG-0288,DOI
+SCR-0456,10.1109/taffc.2025.3564272,Exploiting the Intrinsic Neighborhood Semantic Structure for Domain Adaptation in EEG-Based Emo,include-candidate,EEG cross-subject emotion (journal),EEG-0292,DOI
+SCR-0457,10.1109/taffc.2025.3565570,AM-ConvBLS: Adaptive Manifold Convolutional Broad Learning System for Cross-Session and Cross-S,include-candidate,EEG cross-subject emotion (journal),EEG-0224,DOI
+SCR-0458,10.1109/taffc.2025.3574868,Multi-View Self-Supervised Domain Adaptation for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0113,DOI
+SCR-0459,10.1109/taffc.2025.3580787,TAHAG: Two-Stage Domain Adaptation With Hybrid Adaptive Graph Learning for EEG Emotion Recognit,include-candidate,EEG cross-subject emotion (journal),EEG-0358,DOI
+SCR-0460,10.1109/taffc.2025.3581388,EmotionMIL: An End-to-End Multiple Instance Learning Framework for Emotion Recognition From EEG,include-candidate,EEG cross-subject emotion (journal),EEG-0286,DOI
+SCR-0461,10.1109/taffc.2025.3582740,Dynamical Causal Graph Neural Network for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0269,DOI
+SCR-0462,10.1109/taffc.2025.3588873,A Novel Conditional Adversarial Domain Adaptation Network for EEG Cross-Subject Emotion Recogni,include-candidate,EEG cross-subject emotion (journal),EEG-0097,DOI
+SCR-0463,10.1109/taffc.2025.3593630,Dynamic-Attention-Based EEG State Transition Modeling for Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0268,DOI
+SCR-0464,10.1109/taffc.2025.3595137,MTADA: A Multi-Task Adversarial Domain Adaptation Network for EEG-Based Cross-Subject Emotion R,include-candidate,EEG cross-subject emotion (journal),EEG-0322,DOI
+SCR-0465,10.1109/taffc.2025.3600267,Label Feature Co-Learning for Facial and EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0311,DOI
+SCR-0466,10.1109/taffc.2025.3601809,EEG Coupled Scale-Invariant Dynamics for Emotion Recognition: A Domain Adaptation Approach,include-candidate,EEG cross-subject emotion (journal),EEG-0270,DOI
+SCR-0467,10.1109/taffc.2025.3605833,LibEER: A Comprehensive Benchmark and Algorithm Library for EEG-Based Emotion Recognition,unclear-needs-fulltext,benchmark/library resource; verify at full text,EEG-0312,DOI
+SCR-0468,10.1109/taffc.2025.3607025,Brain-Machine Enhanced Intelligence for Semi-Supervised Facial Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0469,10.1109/taffc.2025.3608571,MIND-EEG: Multi-Granularity Integration Network With Discrete Codebook for EEG-Based Emotion Re,include-candidate,EEG cross-subject emotion (journal),EEG-0319,DOI
+SCR-0470,10.1109/taffc.2025.3611173,STRFLNet: Spatio-Temporal Representation Fusion Learning Network for EEG-Based Emotion Recognit,include-candidate,EEG cross-subject emotion (journal),EEG-0351,DOI
+SCR-0471,10.1109/taffc.2025.3614727,Quantifying Emotional Patterns for EEG-Based Emotion Recognition: An Interpretable Study on EEG,include-candidate,EEG cross-subject emotion (journal),EEG-0345,DOI
+SCR-0472,10.1109/taffc.2025.3633647,Multi-View Cognitive Prior Graph Convolutional Network for Multimodal Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0102,DOI
+SCR-0473,10.1109/taffc.2025.3638592,Gram: A Large General EEG Model for Raw Data Classification and Restoration,unclear-needs-fulltext,general EEG foundation model; not emotion-specific,,
+SCR-0474,10.1109/taffc.2025.3639182,EEG-Based Fear Detection in Women,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0475,10.1109/taffc.2025.3643454,Diagnosis of Major Depressive Disorder With High Suicide Risk Using Slow-Wave Sleep Electroence,exclude,off-topic: MDD/sleep clinical,,
+SCR-0476,10.1109/taffc.2025.3646189,WDANet: Wasserstein Distribution Inspired Dynamic Adversarial Network for EEG-Based Cross-Domai,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0477,10.1109/taffc.2025.3647683,Hybrid Source Selection Fusion Domain-Invariant Attention for Cross-Subject Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0307,DOI
+SCR-0478,10.1109/taffc.2026.3658346,Prompt-Guided Domain Generalization for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0342,DOI
+SCR-0479,10.1109/taffc.2026.3661552,Q-RoFormer: Quaternion Rotation-Based Transformer for Cross-Subject EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0344,DOI
+SCR-0480,10.1109/taffc.2026.3664306,NeuroPhysio: Explainable EEG-Based AI for Affective and Cognitive Load Recognition in Digital H,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0481,10.1109/taffc.2026.3670015,Toward a Realistic Encoding Model of Auditory Affective Understanding in the Brain,unclear-needs-fulltext,auditory-affective encoding model; not recognition,EEG-0360,DOI
+SCR-0482,10.1109/taffc.2026.3670697,Multi-Scale Dynamic Temporal Network With Graph Matching Domain Adaptation for Cross-Subject EE,include-candidate,EEG cross-subject emotion (journal),EEG-0105,DOI
+SCR-0483,10.1109/taffc.2026.3671020,Prototypical Contrastive Learning With Temporal Dynamic Graph Convolutional Network for EEG-Bas,include-candidate,EEG cross-subject emotion (journal),EEG-0343,DOI
+SCR-0484,10.1109/taffc.2026.3674037,EEG-Based Emotion Classification Using Deep Capsule Networks for Subject-Independent and Depend,include-candidate,EEG cross-subject emotion (journal),EEG-0064,DOI
+SCR-0485,10.1109/taffc.2026.3674803,An EEG-Based Multi-Source Domain Knowledge Transfer Framework for Cross-Session and Cross-Subje,include-candidate,EEG cross-subject emotion (journal),EEG-0230,DOI
+SCR-0486,10.1109/taffc.2026.3681271,Spatiotemporal Alignment for EEG-fNIRS Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0487,10.1109/taffc.2026.3684827,Data Distribution Evolution for Robust EEG Emotion Recognition with Limited Data Resource,include-candidate,EEG cross-subject emotion (journal),EEG-0255,DOI
+SCR-0488,10.1109/taffc.2026.3691107,A Low-Rank Approximation based Multi-modal Multi-level Disentangling Network for Efficient Emot,include-candidate,EEG cross-subject emotion (journal),EEG-0218,DOI
+SCR-0489,10.1109/taffc.2026.3691981,DTHFormer: Dual Token Hierarchical Transformer Network for Fine-Grained Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0254,DOI
+SCR-0490,10.1109/taffc.2026.3695876,Multimodal Functional Maximum Correlation for Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0332,DOI
+SCR-0491,10.1109/taffc.2026.3697884,ST-SNN-DSFE: A Spatio-Temporal Hybrid Network for EEG-based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0349,DOI
+SCR-0492,10.1109/tbdata.2024.3489419,AnesFormer: An End-to-End Framework for EEG-Based Anesthetic State Classification,exclude,off-topic: anesthetic-state classification,,
+SCR-0493,10.1109/tbme,A Spatiotemporal Deep Learning Framework for Scalp EEG-Based Automated Pain  Assessment in Chil,exclude,off-topic: pain assessment,,
+SCR-0494,10.1109/tbme.2010.2048568,EEG-Based Emotion Recognition in Music Listening,include-candidate,EEG cross-subject emotion (journal),EEG-0275,DOI
+SCR-0495,10.1109/tbme.2017.2693157,EEG-Based Affect and Workload Recognition in a Virtual Driving Environment for ASD Intervention,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0496,10.1109/tbme.2025.3613730,Self-Supervised Contrastive Pre-Training for EEG-Based Recognition via Cross Device Representat,unclear-needs-fulltext,cross-device EEG recognition; construct unclear,,
+SCR-0497,10.1109/tcbb.2020.3018137,Subject-Independent Emotion Recognition of EEG Signals Based on Dynamic Empirical Convolutional,include-candidate,EEG cross-subject emotion (journal),EEG-0357,DOI
+SCR-0498,10.1109/tcbb.2021.3052811,EEG-Based Brain-Computer Interfaces (BCIs): A Survey of Recent Studies on Signal Sensing Techno,exclude,survey,,
+SCR-0499,10.1109/tcds.2018.2826840,Domain Adaptation Techniques for EEG-Based Emotion Recognition: A Comparative Study on Two Publ,include-candidate,EEG cross-subject emotion (journal),EEG-0265,DOI
+SCR-0500,10.1109/tcds.2019.2949306,Domain Adaptation for EEG Emotion Recognition Based on Latent Representation Similarity,include-candidate,EEG cross-subject emotion (journal),EEG-0263,DOI
+SCR-0501,10.1109/tcds.2020.2999337,A Novel Bi-Hemispheric Discrepancy Model for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0008,DOI
+SCR-0502,10.1109/tcds.2020.3007453,Transfer Learning for EEG-Based Brain–Computer Interfaces: A Review of Progress Made Since 2016,exclude,review (transfer learning),,
+SCR-0503,10.1109/tcds.2021.3051465,EEG Emotion Recognition Based on 3-D Feature Representation and Dilated Fully Convolutional Net,include-candidate,EEG cross-subject emotion (journal),EEG-0271,DOI
+SCR-0504,10.1109/tcds.2021.3082803,"GFIL: A Unified Framework for the Importance Analysis of Features, Frequency Bands, and Channel",include-candidate,EEG cross-subject emotion (journal),EEG-0299,DOI
+SCR-0505,10.1109/tcds.2021.3098842,Can Emotion Be Transferred?—A Review on Transfer Learning for EEG-Based Emotion Recognition,exclude,review (transfer learning),,
+SCR-0506,10.1109/tcds.2021.3137251,Recognizing Tonal and Nontonal Mandarin Sentences for EEG-Based Brain-Computer Interface,exclude,off-topic: Mandarin speech decoding,,
+SCR-0507,10.1109/tcds.2023.3270170,EEG-Based Emotion Recognition Using Trainable Adjacency Relation Driven Graph Convolutional Net,include-candidate,EEG cross-subject emotion (journal),EEG-0274,DOI
+SCR-0508,10.1109/tcds.2023.3293321,A Hybrid End-to-End Spatiotemporal Attention Neural Network With Graph-Smooth Signals for EEG E,include-candidate,EEG cross-subject emotion (journal),EEG-0217,DOI
+SCR-0509,10.1109/tcds.2024.3391131,Minimizing EEG Human Interference: A Study of an Adaptive EEG Spatial Feature Extraction With D,unclear-needs-fulltext,adaptive EEG spatial feature; construct unclear,,
+SCR-0510,10.1109/tcds.2024.3417534,Cross-Subject Emotion Recognition From Multichannel EEG Signals Using Multivariate Decompositio,include-candidate,EEG cross-subject emotion (journal),EEG-0101,DOI
+SCR-0511,10.1109/tcds.2024.3432752,GLADA: Global and Local Associative Domain Adaptation for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0300,DOI
+SCR-0512,10.1109/tcds.2024.3470248,Functional Connectivity Patterns Learning for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0090,DOI
+SCR-0513,10.1109/tcds.2025.3529669,TRANSIT-EEG—A Framework for Cross-Subject Classification With Subject Specific Adaptation,unclear-needs-fulltext,generic cross-subject classification,,
+SCR-0514,10.1109/tcds.2025.3545666,Cross-Subject and Cross-Session EEG Emotion Recognition Based on Multisource Structural Deep Cl,include-candidate,EEG cross-subject emotion (journal),EEG-0106,DOI
+SCR-0515,10.1109/tcds.2025.3552124,Multimodal Discriminative Network for Emotion Recognition Across Individuals,include-candidate,EEG cross-subject emotion (journal),EEG-0335,DOI
+SCR-0516,10.1109/tcds.2025.3555517,CLARE: Cognitive Load Assessment in Real-Time With Multimodal Data,exclude,off-topic: cognitive-load assessment,,
+SCR-0517,10.1109/tcds.2025.3566229,A Unified Physiological Signal Interaction Network for Cross-Dataset Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0225,DOI
+SCR-0518,10.1109/tcds.2025.3595203,CIDDA: Classifier-Driven Implicit Discriminator Domain Adaptation for EEG-Based Emotion Recogni,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0519,10.1109/tcds.2026.3661120,HeteFedEEG: Prototype-Transfer Heterogeneous Federated Learning for EEG-based Emotion Recogniti,include-candidate,EEG cross-subject emotion (journal),EEG-0406,DOI
+SCR-0520,10.1109/tcds.2026.3661567,Low-Dimensional Matrix Discriminant Analysis of EEG Network Connectivity on Riemannian Manifold,unclear-needs-fulltext,EEG connectivity (Riemannian); construct unclear,EEG-0314,DOI
+SCR-0521,10.1109/tce.2023.3325317,DREAM: Deep Learning-Based Recognition of Emotions From Multiple Affective Modalities Using Con,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0522,10.1109/tce.2024.3524401,Emotion Recognition Empowered Human-Computer Interaction With Domain Adaptation Network,include-candidate,EEG cross-subject emotion (journal),EEG-0287,DOI
+SCR-0523,10.1109/tce.2026.3700485,Structured Tokenization of BERT for Tabular Classification,exclude,"BERT tabular classification, not EEG",,
+SCR-0524,10.1109/tcsii.2022.3163141,Efficient Sample and Feature Importance Mining in Semi-Supervised EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0277,DOI
+SCR-0525,10.1109/tcss.2022.3153660,Multi-Source Domain Transfer Discriminative Dictionary Learning Modeling for Electroencephalogr,include-candidate,EEG cross-subject emotion (journal),EEG-0330,DOI
+SCR-0526,10.1109/tcss.2023.3298324,Cross-Cultural Emotion Recognition With EEG and Eye Movement Signals Based on Multiple Stacked ,include-candidate,EEG cross-subject emotion (journal),EEG-0245,DOI
+SCR-0527,10.1109/tcss.2023.3314508,Discriminative Joint Knowledge Transfer With Online Updating Mechanism for EEG-Based Emotion Re,include-candidate,EEG cross-subject emotion (journal),EEG-0260,DOI
+SCR-0528,10.1109/tcss.2024.3412074,Dense Graph Convolutional With Joint Cross-Attention Network for Multimodal Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0258,DOI
+SCR-0529,10.1109/tcss.2024.3450717,Semantic Disentangling for Audiovisual Induced Emotion,unclear-needs-fulltext,audiovisual induced emotion; EEG unclear,,
+SCR-0530,10.1109/tcss.2024.3488201,Ugan: Uncertainty-Guided Graph Augmentation Network for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0362,DOI
+SCR-0531,10.1109/tcss.2024.3519300,MMDA: A Multimodal and Multisource Domain Adaptation Method for Cross-Subject Emotion Recogniti,include-candidate,EEG cross-subject emotion (journal),EEG-0320,DOI
+SCR-0532,10.1109/tcss.2025.3622319,Deep Representation Learning With Assisted Domain Adaptation for EEG-Based Cross-Subject Emotio,include-candidate,EEG cross-subject emotion (journal),EEG-0257,DOI
+SCR-0533,10.1109/tcss.2025.3625747,SEmotion: Knowledge-Guided Sigmoid-Constrained Network for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0348,DOI
+SCR-0534,10.1109/tcss.2026.3674085,Unified Multimodal Representation Learning With Prototype Calibration for Cross-Subject Few-Sho,include-candidate,EEG cross-subject emotion (journal),EEG-0363,DOI
+SCR-0535,10.1109/tcyb.2019.2904052,Multisource Transfer Learning for Cross-Subject EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0421,DOI
+SCR-0536,10.1109/tcyb.2020.2987575,Emotion Recognition From Multimodal Physiological Signals Using a Regularized Deep Fusion of Ke,include-candidate,EEG cross-subject emotion (journal),EEG-0281,DOI
+SCR-0537,10.1109/tcyb.2025.3550191,AdamGraph: Adaptive Attention-Modulated Graph Network for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0226,DOI
+SCR-0538,10.1109/tetc.2021.3087174,Graph-Embedded Convolutional Neural Network for Image-Based EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0303,DOI
+SCR-0539,10.1109/tetci.2023.3306253,Towards Domain Generalization for ECG and EEG Classification: Algorithms and Benchmarks,unclear-needs-fulltext,ECG+EEG DG benchmark; not emotion-specific,,
+SCR-0540,10.1109/tetci.2024.3406422,Comprehensive Multisource Learning Network for Cross-Subject Multimodal Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0243,DOI
+SCR-0541,10.1109/tetci.2024.3449926,Distillation-Based Domain Generalization for Cross-Dataset EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0262,DOI
+SCR-0542,10.1109/tfuzz.2026.3696832,Discriminative Knowledge Fuzzy Transfer Learning Guided by Resting-state EEG for Cross-subject ,include-candidate,EEG cross-subject emotion (journal),EEG-0261,DOI
+SCR-0543,10.1109/thms.2019.2904615,A Context-Supported Deep Learning Framework for Multimodal Brain Imaging Classification,unclear-needs-fulltext,multimodal brain imaging; modality unclear,,
+SCR-0544,10.1109/thms.2026.3654245,GMCDA: Graph-Based Multisource Conditional Distribution Domain Adaptation Network for EEG Recog,include-candidate,EEG cross-subject emotion (journal),EEG-0301,DOI
+SCR-0545,10.1109/tii.2022.3217120,Joint EEG Feature Transfer and Semisupervised Cross-Subject Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0309,DOI
+SCR-0546,10.1109/tii.2025.3636892,Multimodal Feature Interaction and High-Quality Pseudolabel Generation With Self-Training for C,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0547,10.1109/tii.2026.3692209,Multiview Graph Learning for Mental Stress Recognition in Human–Machine Interaction,exclude,off-topic: mental-stress recognition,,
+SCR-0548,10.1109/tim.2021.3124056,Self-Weighted Semi-Supervised Classification for Joint EEG-Based Emotion Recognition and Affect,include-candidate,EEG cross-subject emotion (journal),EEG-0352,DOI
+SCR-0549,10.1109/tim.2022.3168927,Fusing Frequency-Domain Features and Brain Connectivity Features for Cross-Subject Emotion Reco,include-candidate,EEG cross-subject emotion (journal),EEG-0297,DOI
+SCR-0550,10.1109/tim.2022.3205894,Normal Inverse Gaussian Features for EEG-Based Automatic Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0338,DOI
+SCR-0551,10.1109/tim.2023.3277985,Multisource Associate Domain Adaptation for Cross-Subject and Cross-Session EEG Emotion Recogni,include-candidate,EEG cross-subject emotion (journal),EEG-0120,DOI
+SCR-0552,10.1109/tim.2023.3302938,Cross-Subject EEG-Based Emotion Recognition via Semisupervised Multisource Joint Distribution A,include-candidate,EEG cross-subject emotion (journal),EEG-0248,DOI
+SCR-0553,10.1109/tim.2023.3338676,MetaEmotionNet: Spatial–Spectral–Temporal-Based Attention 3-D Dense Network With Meta-Learning ,include-candidate,EEG cross-subject emotion (journal),EEG-0323,DOI
+SCR-0554,10.1109/tim.2024.3398103,Generalized Contrastive Partial Label Learning for Cross-Subject EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0302,DOI
+SCR-0555,10.1109/tim.2024.3428607,MECAM: A Novel Multi-Axis EEG Channel Attention Model for Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0317,DOI
+SCR-0556,10.1109/tim.2025.3533618,Contrastive Learning of EEG Representation of Brain Area for Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0112,DOI
+SCR-0557,10.1109/tim.2025.3544334,Band-Level Adaptive Fusion Network for Cross-Subject EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0237,DOI
+SCR-0558,10.1109/tim.2025.3551924,Multimodal Semi-Supervised Domain Adaptation Using Cross-Modal Learning and Joint Distribution ,include-candidate,EEG cross-subject emotion (journal),EEG-0334,DOI
+SCR-0559,10.1109/tim.2025.3553234,Unsupervised Domain Adaptation With Pseudo-Label Propagation for Cross-Domain EEG Emotion Recog,include-candidate,EEG cross-subject emotion (journal),EEG-0091,DOI
+SCR-0560,10.1109/tim.2025.3558792,A Temporal-Spatial Embedding and Dynamic Aggregation Network With Adaptive Weighting Spectrum f,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0561,10.1109/tim.2026.3670586,MILFNet: Multiple Instance Learning-Based FastSlow Network With Multitask Autoencoder for Cross,include-candidate,EEG cross-subject emotion (journal),EEG-0318,DOI
+SCR-0562,10.1109/tim.2026.3701192,STRAViT: A Spatial-Temporal Feature-Reshaped Agent Vision Transformer for EEG-based Emotion Rec,include-candidate,EEG cross-subject emotion (journal),EEG-0350,DOI
+SCR-0563,10.1109/tmm.2021.3124080,CEAP-360VR: A Continuous Physiological and Behavioral Emotion Annotation Dataset for 360$^\circ,unclear-needs-fulltext,360VR annotation dataset; EEG unclear,,
+SCR-0564,10.1109/tmm.2024.3385676,PGCN: Pyramidal Graph Convolutional Network for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0339,DOI
+SCR-0565,10.1109/tmm.2024.3521793,Adaptive Knowledge Distillation With Attention-Based Multi-Modal Fusion for Robust Dim Object D,exclude,visual object detection,,
+SCR-0566,10.1109/tmm.2025.3535344,DISD-Net: A Dynamic Interactive Network With Self-Distillation for Cross-Subject Multi-Modal Em,include-candidate,EEG cross-subject emotion (journal),EEG-0253,DOI
+SCR-0567,10.1109/tmm.2026.3673551,Enhancing Generalization for EEG-based Emotion Recognition Models with the Personality Cross-At,include-candidate,EEG cross-subject emotion (journal),EEG-0290,DOI
+SCR-0568,10.1109/tnnls,Brain Dynamics in Predicting Driving Fatigue Using a Recurrent Self-Evolving  Fuzzy Neural Netw,exclude,off-topic: driving fatigue,,
+SCR-0569,10.1109/tnnls.2022.3168935,Frame-Level Teacher–Student Learning With Data Privacy for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0295,DOI
+SCR-0570,10.1109/tnnls.2022.3190448,Self-Supervised Learning for Electroencephalography,unclear-needs-fulltext,self-supervised EEG; construct unclear,,
+SCR-0571,10.1109/tnnls.2024.3350085,Deep Multiview Module Adaption Transfer Network for Subject-Specific EEG Recognition,unclear-needs-fulltext,subject-specific EEG recognition; construct unclear,,
+SCR-0572,10.1109/tnnls.2024.3405663,An Efficient Graph Learning System for Emotion Recognition Inspired by the Cognitive Prior Grap,include-candidate,EEG cross-subject emotion (journal),EEG-0231,DOI
+SCR-0573,10.1109/tnnls.2024.3493425,EEGMatch: Learning With Incomplete Labels for Semisupervised EEG-Based Cross-Subject Emotion Re,include-candidate,EEG cross-subject emotion (journal),EEG-0024,DOI
+SCR-0574,10.1109/tnnls.2025.3546283,Neuron Perception Inspired EEG Emotion Recognition With Parallel Contrastive Learning,include-candidate,EEG cross-subject emotion (journal),EEG-0337,DOI
+SCR-0575,10.1109/tnnls.2025.3552603,EmT: A Novel Transformer for Generalized Cross-Subject EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0015,DOI
+SCR-0576,10.1109/tnsre,EEGSym: Overcoming Inter-Subject Variability in Motor Imagery Based BCIs With  Deep Learning.,exclude,off-topic: motor imagery,,
+SCR-0577,10.1109/tnsre.2017.2699784,EEG-Based User Reaction Time Estimation Using Riemannian Geometry Features,exclude,off-topic: reaction-time estimation,,
+SCR-0578,10.1109/tnsre.2018.2842464,Intersession Instability in fNIRS-Based Emotion Recognition,exclude,fNIRS-based emotion,,
+SCR-0579,10.1109/tnsre.2021.3059429,Enhancing EEG-Based Classification of Depression Patients Using Spatial Information,exclude,off-topic: depression detection,,
+SCR-0580,10.1109/tnsre.2021.3111689,EEGFuseNet: Hybrid Unsupervised Deep Feature Characterization and Fusion for High-Dimensional E,include-candidate,EEG cross-subject emotion (journal),EEG-0016,DOI
+SCR-0581,10.1109/tnsre.2022.3166517,Inference of Brain States Under Anesthesia With Meta Learning Based Deep Learning Models,exclude,off-topic: anesthesia brain states,,
+SCR-0582,10.1109/tnsre.2022.3207494,Multi-Source Decentralized Transfer for Privacy-Preserving BCIs,unclear-needs-fulltext,privacy-preserving BCIs; construct unclear,EEG-0417,DOI
+SCR-0583,10.1109/tnsre.2022.3230250,EEG Conformer: Convolutional Transformer for EEG Decoding and Visualization,unclear-needs-fulltext,EEG Conformer; general decoding,,
+SCR-0584,10.1109/tnsre.2022.3233109,Cross-Session Emotion Recognition by Joint Label-Common and Label-Specific EEG Features Explora,include-candidate,EEG cross-subject emotion (journal),EEG-0246,DOI
+SCR-0585,10.1109/tnsre.2023.3236687,Cross-Subject Emotion Recognition Based on Domain Similarity of EEG Signal Transfer Learning,include-candidate,EEG cross-subject emotion (journal),EEG-0249,DOI
+SCR-0586,10.1109/tnsre.2024.3355750,Graph Neural Network-Based EEG Classification: A Survey,exclude,survey (GNN EEG),,
+SCR-0587,10.1109/tnsre.2024.3389037,Multi-Scale Masked Autoencoders for Cross-Session Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0329,DOI
+SCR-0588,10.1109/tnsre.2024.3445115,Online Privacy-Preserving EEG Classification by Source-Free Transfer Learning,unclear-needs-fulltext,source-free EEG; construct unclear,,
+SCR-0589,10.1109/tnsre.2025.3603190,A Progressive Multi-Domain Adaptation Network With Reinforced Self-Constructed Graphs for Cross,include-candidate,EEG cross-subject emotion (journal),EEG-0109,DOI
+SCR-0590,10.1109/tpami.2023.3257846,Brain-Machine Coupled Learning Method for Facial Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0591,10.1109/tvcg.2026.3680592,CTFear: A Fear Emotion Intensity Classification Method Based on EEG and Real-Time Labeling in V,include-candidate,EEG cross-subject emotion (journal),EEG-0241,DOI
+SCR-0592,10.1111/exsy.13577,Effects of feature reduction on emotion recognition using EEG signals and machine learning,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0593,10.11113/jt.v78.8842,Optimization of least squares support vector machine technique using genetic algorithm for elec,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0594,10.1142/s0129065722500058,From Intricacy to Conciseness: A Progressive Transfer Strategy for EEG-Based Cross-Subject Emot,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0595,10.1142/s0129065722500216,Deep Learning Methods for Multi-Channel EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0596,10.1142/s0129065722500320,Epileptic Seizure Prediction Using Deep Neural Networks Via Transfer Learning  and Multi-Featur,exclude,off-topic: seizure prediction,,
+SCR-0597,10.1142/s0129065722500575,Unraveling the Development of an Algorithm for Recognizing Primary Emotions Through Electroence,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0598,10.1142/s0129065725500418,Interactive EEG Emotion Recognition with Incremental Gaussian Processes,include-candidate,EEG cross-subject emotion (journal),EEG-0409,DOI
+SCR-0599,10.1142/s0219519423400808,EEG SIGNAL-DRIVEN HUMAN-COMPUTER INTERACTION EMOTION RECOGNITION MODEL USING AN ATTENTIONAL NEU,include-candidate,EEG cross-subject emotion (journal),EEG-0387,DOI
+SCR-0600,10.1142/s0219519425400974,A CNN-TRANSFORMER-BASED BRAIN-COMPUTER INTERFACE MODEL FOR DIGITAL ART THERAPY IN DEPRESSION IN,exclude,off-topic: depression/art therapy,,
+SCR-0601,10.1142/s0219519426400269,CONLEAD: CONTRASTIVE LEARNING WITH EMBEDDING AND ADAPTIVE DISTANCE FOR EEG-BASED EMOTION RECOGN,include-candidate,EEG cross-subject emotion (journal),EEG-0373,DOI
+SCR-0602,10.1142/s0219519426500430,ENHANCING EEG EMOTION RECOGNITION WITH PARALLEL 3D GRAPH CONVOLUTION AND ATTENTION MULTI-SCALE ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0603,10.1145/3152128,Implicit Emotion Communication: EEG Classification and Haptic Feedback,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0604,10.1145/3583885,Unsupervised Domain Adaptation by Causal Learning for Biometric Signal-based HCI,unclear-needs-fulltext,biometric-signal HCI; construct unclear,,
+SCR-0605,10.1145/3666002,Research Progress of EEG-Based Emotion Recognition: A Survey,exclude,survey,,
+SCR-0606,10.1145/3786588,MSDA-Net: Multi-source Domain Adaptive Network for Multi-modal Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0157,DOI
+SCR-0607,10.1155/2013/618649,Real-Time EEG-Based Happiness Detection System,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0608,10.1155/2018/6740846,Factor Analysis for Finding Invariant Neural Descriptors of Human Emotions,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0609,10.1155/2020/2909267,Eye-Tracking Analysis for Emotion Recognition,exclude,eye-tracking only,,
+SCR-0610,10.1155/2020/5046315,An Automatic Epilepsy Detection Method Based on Improved Inductive Transfer  Learning.,exclude,off-topic: epilepsy detection,,
+SCR-0611,10.1155/2024/6091523,EEG-Based Emotion Recognition Datasets for Virtual Environments: A Survey,exclude,survey (datasets),,
+SCR-0612,10.1155/int/9618884,Mind to Music: An EEG Signal-Driven Real-Time Emotional Music Generation System,unclear-needs-fulltext,emotional music generation system; verify recognition,,
+SCR-0613,10.1166/jmihi.2015.1490,Subject-Dependent and Subject-Independent Emotion Classification Using Unimodal and Multimodal ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0614,10.1166/jmihi.2021.3340,Design and Implementation of Human-Computer Interaction Systems Based on Transfer Support Vecto,unclear-needs-fulltext,HCI transfer SVM; construct unclear,,
+SCR-0615,10.1177/15500594251364017,BiLSTM-Based Human Emotion Classification Using EEG Signal,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0616,10.1177/15500594251366792,Advanced Facial Expression Recognition Using Model Averaging Ensembles of Convolutional Neural ,exclude,facial-expression only,,
+SCR-0617,10.1186/s12911-017-0562-x,Subject-independent emotion recognition based on physiological signals: a three-stage decision ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0618,10.1186/s12911-022-02042-x,Detection of K-complexes in EEG waveform images using faster R-CNN and deep transfer learning,exclude,off-topic: K-complex sleep detection,,
+SCR-0619,10.1186/s40708-024-00220-3,Cross subject emotion identification from multichannel EEG sub-bands using Tsallis entropy feat,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0620,10.1186/s40708-024-00242-x,A temporal-spectral graph convolutional neural network model for EEG emotion recognition within,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0621,10.1186/s40708-024-00245-8,Enhancing cross-subject emotion recognition precision through unimodal EEG: a novel emotion pre,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0622,10.11999/jeit250424,Bimodal Emotion Recognition Method Based on Dual-stream Attention and Adversarial Mutual Recons,exclude,Chinese-language journal,,
+SCR-0623,10.12263/dzxb.20250486,Reconstructed Transfer Subspace Based Multi-View Domain Adaptation Method for Electroencephalog,exclude,Chinese-language journal (Acta Electronica Sinica),,
+SCR-0624,10.1371/journal.pone.0056624,Collaborative Filtering for Brain-Computer Interaction Using Transfer Learning and Active Class,unclear-needs-fulltext,BCI collaborative filtering; construct unclear,,
+SCR-0625,10.1371/journal.pone.0253383,Automatic subject-specific spatiotemporal feature selection for subject-independent affective B,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0626,10.1371/journal.pone.0274203,Emotion recognition while applying cosmetic cream using deep learning from EEG data; cross-subj,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0627,10.1371/journal.pone.0322583,Research on emotion recognition using sparse EEG channels and cross-subject modeling based on C,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0628,10.14445/23488549/ijece-v13i4p109,EvoCausal-PhysioNet: Lifelong Physiological Signal Recognition with Continual Causal Graph-Tran,unclear-needs-fulltext,lifelong physiological recognition; construct unclear,,
+SCR-0629,10.1504/ijbet.2026.154168,"Real-time emotion detection from integrating electroencephalography, facial expressions and spe",include-candidate,EEG cross-subject emotion (journal),,
+SCR-0630,10.1631/fitee.2100489,A Personality-Guided Affective Brain–Computer Interface for Implementation of Emotional Intelli,include-candidate,EEG cross-subject emotion (journal),EEG-0221,DOI
+SCR-0631,10.18178/ijmlc.2017.7.4.625,Passive EEG-based emotional state cognition using subject-independent feature extraction,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0632,10.18502/fbt.v10i1.11512,Emotion Recognition Using Continuous Wavelet Transform and Ensemble of Convolutional Neural Net,include-candidate,EEG cross-subject emotion (journal),EEG-0394,DOI
+SCR-0633,10.22266/ijies2024.0229.71,EEG-Based Emotion Classification: A Biologically Informed Channel Selection Approach,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0634,10.2298/csis250215053w,A spatio-temporal Graph Neural Network for EEG Emotion Recognition Based on Regional and Global,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0635,10.24425/mms.2022.140030,TRANSITION OF EMOTIONS FROM THE NEGATIVELY EXCITED STATE TO POSITIVE UNEXCITED STATE: AN ERP PE,unclear-needs-fulltext,ERP emotion-transition; recognition metric unclear,,
+SCR-0636,10.31083/j.jin2301018,Fusion of Multi-domain EEG Signatures Improves Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0174,DOI
+SCR-0637,10.31083/jin41547,EEG-ERnet: Emotion Recognition based on Rhythmic EEG Convolutional Neural Network Model,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0638,10.31083/jin44121,A Multi-Teacher Distilling Framework With Data Privacy for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0367,DOI
+SCR-0639,10.3233/thc-174739,Multi-subject subspace alignment for non-stationary EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0175,DOI
+SCR-0640,10.32598/bcn.2021.3133.1,A Hybrid EEG-based Emotion Recognition Approach Using Wavelet Convolutional Neural Networks and,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0641,10.32604/cmc.2025.066702,EEG Scalogram Analysis in Emotion Recognition: A Swin Transformer and TCN-Based Approach,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0642,10.3389/fnbot.2017.00019,Cross-Subject EEG Feature Selection for Emotion Recognition Using Transfer Recursive Feature El,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0643,10.3389/fnbot.2024.1481746,Directional Spatial and Spectral Attention Network (DSSA Net) for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0176,DOI
+SCR-0644,10.3389/fncom.2019.00053,Multi-method Fusion of Cross-Subject Emotion Recognition Based on High-Dimensional EEG Features,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0645,10.3389/fncom.2021.741086,Emotion Recognition Based on Dynamic Energy Features Using a Bi-LSTM Network,include-candidate,EEG cross-subject emotion (journal),EEG-0177,DOI
+SCR-0646,10.3389/fncom.2022.909553,A P300-Detection Method Based on Logistic Regression and a Convolutional Neural Network,exclude,off-topic: P300 detection,,
+SCR-0647,10.3389/fncom.2024.1416494,EEG-based emotion recognition using graph convolutional neural network with dual attention mech,include-candidate,EEG cross-subject emotion (journal),EEG-0391,DOI
+SCR-0648,10.3389/fncom.2025.1589247,CNN-BiLSTM and DC-IGN fusion model and piecewise exponential attenuation optimization: an innov,include-candidate,EEG cross-subject emotion (journal),EEG-0178,DOI
+SCR-0649,10.3389/fnhum.2017.00334,Improving EEG-Based Emotion Classification Using Conditional Transfer Learning,include-candidate,EEG cross-subject emotion (journal),EEG-0179,DOI
+SCR-0650,10.3389/fnhum.2019.00054,Linking Emotional Reactivity Between Laboratory Tasks and Immersive Environments Using Behavior,unclear-needs-fulltext,emotional reactivity (behavioral); EEG unclear,,
+SCR-0651,10.3389/fnhum.2020.605246,Two-Level Domain Adaptation Neural Network for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0180,DOI
+SCR-0652,10.3389/fnhum.2021.621493,MindLink-Eumpy: An Open-Source Python Toolbox for Multimodal Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0181,DOI
+SCR-0653,10.3389/fnhum.2022.1051463,Decoding the neural signatures of valence and arousal from portable EEG headset,include-candidate,EEG cross-subject emotion (journal),EEG-0182,DOI
+SCR-0654,10.3389/fnhum.2022.921346,Multi-source joint domain adaptation for cross-subject and cross-session emotion recognition fr,include-candidate,EEG cross-subject emotion (journal),EEG-0183,DOI
+SCR-0655,10.3389/fnhum.2022.936393,A Spherical Phase Space Partitioning Based Symbolic Time Series Analysis (SPSP-STSA) for Emotio,include-candidate,EEG cross-subject emotion (journal),EEG-0184,DOI
+SCR-0656,10.3389/fnhum.2023.1132254,SSTM-IS: simplified STM method based on instance selection for real-time EEG emotion recognitio,include-candidate,EEG cross-subject emotion (journal),EEG-0185,DOI
+SCR-0657,10.3389/fnhum.2023.1169949,STGATE: Spatial-temporal graph attention network with a transformer encoder for EEG-based emoti,include-candidate,EEG cross-subject emotion (journal),EEG-0186,DOI
+SCR-0658,10.3389/fnhum.2023.1280241,Hybrid transfer learning strategy for cross-subject EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0187,DOI
+SCR-0659,10.3389/fnhum.2024.1421922,Harnessing Few-Shot Learning for EEG signal classification: a survey of state-of-the-art techni,exclude,survey (few-shot),,
+SCR-0660,10.3389/fnhum.2024.1464431,Multi-source domain adaptation for EEG emotion recognition based on inter-domain sample hybridi,include-candidate,EEG cross-subject emotion (journal),EEG-0188,DOI
+SCR-0661,10.3389/fnhum.2024.1471634,Domain adaptation spatial feature perception neural network for cross-subject EEG emotion recog,include-candidate,EEG cross-subject emotion (journal),EEG-0189,DOI
+SCR-0662,10.3389/fnhum.2025.1445763,Cross-subject affective analysis based on dynamic brain functional networks,include-candidate,EEG cross-subject emotion (journal),EEG-0190,DOI
+SCR-0663,10.3389/fnhum.2026.1723907,DSP-MCF: dual stream pre-training and multi-view consistency fine-tuning for cross-subject EEG ,include-candidate,EEG cross-subject emotion (journal),EEG-0191,DOI
+SCR-0664,10.3389/fnins.2018.00162,Exploring EEG Features in Cross-Subject Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0001,DOI
+SCR-0665,10.3389/fnins.2020.00087,Latent Factor Decoding of Multi-Channel EEG for Emotion Recognition Through Autoencoder-Like Ne,include-candidate,EEG cross-subject emotion (journal),EEG-0192,DOI
+SCR-0666,10.3389/fnins.2021.611653,Cross-Subject EEG Emotion Recognition With Self-Organized Graph Neural Network,include-candidate,EEG cross-subject emotion (journal),EEG-0014,DOI
+SCR-0667,10.3389/fnins.2021.626277,Cross-Subject EEG-Based Emotion Recognition Through Neural Networks With Stratified Normalizati,include-candidate,EEG cross-subject emotion (journal),EEG-0050,DOI
+SCR-0668,10.3389/fnins.2021.677106,Multi-Source Co-adaptation for EEG-Based Emotion Recognition by Mining Correlation Information,include-candidate,EEG cross-subject emotion (journal),EEG-0193,DOI
+SCR-0669,10.3389/fnins.2021.719869,Relaxation Degree Analysis Using Frontal Electroencephalogram Under Virtual Reality Relaxation ,unclear-needs-fulltext,relaxation degree; borderline affective,,
+SCR-0670,10.3389/fnins.2021.778488,MS-MDA: Multisource Marginal Distribution Adaptation for Cross-Subject and Cross-Session EEG Em,include-candidate,EEG cross-subject emotion (journal),EEG-0006,DOI
+SCR-0671,10.3389/fnins.2022.1044631,Dual attentive fusion for EEG-based brain-computer interfaces,unclear-needs-fulltext,dual attentive EEG BCIs; construct unclear,,
+SCR-0672,10.3389/fnins.2022.801666,Learning New Vocabulary Implicitly During Sleep Transfers With Cross-Modal Generalization Into ,exclude,off-topic: sleep vocabulary learning,,
+SCR-0673,10.3389/fnins.2022.850906,Robust Latent Multi-Source Adaptation for Encephalogram-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0194,DOI
+SCR-0674,10.3389/fnins.2022.865201,Not All Electrode Channels Are Needed: Knowledge Transfer From Only Stimulated Brain Regions fo,include-candidate,EEG cross-subject emotion (journal),EEG-0195,DOI
+SCR-0675,10.3389/fnins.2022.878146,Electroencephalograph-Based Emotion Recognition Using Brain Connectivity Feature and Domain Ada,include-candidate,EEG cross-subject emotion (journal),EEG-0196,DOI
+SCR-0676,10.3389/fnins.2023.1213099,Local domain generalization with low-rank constraint for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0197,DOI
+SCR-0677,10.3389/fnins.2023.1247082,Possibilistic distribution distance metric: a robust domain adaptation learning method,include-candidate,EEG cross-subject emotion (journal),EEG-0198,DOI
+SCR-0678,10.3389/fnins.2023.1288580,Cross-subject emotion EEG signal recognition based on source microstate analysis,include-candidate,EEG cross-subject emotion (journal),EEG-0199,DOI
+SCR-0679,10.3389/fnins.2024.1293962,MISNet: multi-source information-shared EEG emotion recognition network with two-stream structu,include-candidate,EEG cross-subject emotion (journal),EEG-0200,DOI
+SCR-0680,10.3389/fnins.2024.1458815,Discriminative possibilistic clustering promoting cross-domain emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0201,DOI
+SCR-0681,10.3389/fnins.2025.1512799,Emotion recognition based on multimodal physiological electrical signals,include-candidate,EEG cross-subject emotion (journal),EEG-0202,DOI
+SCR-0682,10.3389/fnins.2025.1592070,Domain adaptive deep possibilistic clustering for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0203,DOI
+SCR-0683,10.3389/fnins.2025.1704476,RS-STGCN: Regional-Synergy Spatio-Temporal Graph Convolutional Network for emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0204,DOI
+SCR-0684,10.3389/fnins.2026.1665145,MSGM: a multi-scale spatiotemporal graph Mamba for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0205,DOI
+SCR-0685,10.3389/fnins.2026.1835552,Emotion recognition based on the temporal patterns of electroencephalogram signals and electrod,include-candidate,EEG cross-subject emotion (journal),EEG-0206,DOI
+SCR-0686,10.3389/fpsyg.2021.721266,A Domain Adaptation Sparse Representation Classifier for Cross-Domain Electroencephalogram-Base,include-candidate,EEG cross-subject emotion (journal),EEG-0207,DOI
+SCR-0687,10.3389/fpsyg.2021.809459,Multi-Source and Multi-Representation Adaptation for Cross-Domain Electroencephalography Emotio,include-candidate,EEG cross-subject emotion (journal),EEG-0208,DOI
+SCR-0688,10.3389/fpsyg.2022.833007,Cross-Modal Transfer Learning From EEG to Functional Near-Infrared Spectroscopy for Classificat,unclear-needs-fulltext,EEG->fNIRS transfer; construct unclear,,
+SCR-0689,10.3389/fpsyg.2022.864047,Using Facial Micro-Expressions in Combination With EEG and Physiological Signals for Emotion Re,include-candidate,EEG cross-subject emotion (journal),EEG-0209,DOI
+SCR-0690,10.3389/fpsyg.2022.899983,Transfer Discriminative Dictionary Pair Learning Approach for Across-Subject EEG Emotion Classi,include-candidate,EEG cross-subject emotion (journal),EEG-0210,DOI
+SCR-0691,10.3389/fpsyg.2023.1217178,Identifying relevant asymmetry features of EEG for emotion processing,include-candidate,EEG cross-subject emotion (journal),EEG-0211,DOI
+SCR-0692,10.3389/fpsyt.2021.837149,Depression Assessment Method: An EEG Emotion Recognition Framework Based on Spatiotemporal Neur,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0693,10.3389/fpsyt.2025.1494369,Identifying relevant EEG channels for subject-independent emotion recognition using attention n,include-candidate,EEG cross-subject emotion (journal),EEG-0212,DOI
+SCR-0694,10.3389/fpsyt.2025.1633860,DGAT: a dynamic graph attention neural network framework for EEG emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0213,DOI
+SCR-0695,10.3390/a18100664,GMHCA-MCBILSTM: A Gated Multi-Head Cross-Modal Attention-Based Network for Emotion Recognition ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0696,10.3390/ai6110288,Understanding What the Brain Sees: Semantic Recognition from EEG Responses to Visual Stimuli Us,exclude,off-topic: visual semantic decoding,,
+SCR-0697,10.3390/app11020674,A Novel Approach to EEG Speech Activity Detection with Visual Stimuli and Mobile BCI,exclude,off-topic: speech-activity detection,,
+SCR-0698,10.3390/app11094131,Emotion Recognition: An Evaluation of ERP Features Acquired from Frontal EEG Electrodes,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0699,10.3390/app132312832,A Fusion Framework for Confusion Analysis in Learning Based on EEG Signals,exclude,off-topic: confusion analysis,,
+SCR-0700,10.3390/bdcc9110280,Cross-Dataset Emotion Valence Prediction Approach from 4-Channel EEG: CNN Model and Multi-Modal,include-candidate,EEG cross-subject emotion (journal),EEG-0133,DOI
+SCR-0701,10.3390/bioengineering10010054,A Novel Baseline Removal Paradigm for Subject-Independent Features in Emotion Classification Us,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0702,10.3390/brainsci11111392,Manifold Feature Fusion with Dynamical Feature Selection for Cross-Subject Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0066,DOI
+SCR-0703,10.3390/brainsci12080987,CR-GCN: Channel-Relationships-Based Graph Convolutional Network for EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0704,10.3390/brainsci13040685,Emotion Recognition from Spatio-Temporal Representation of EEG Signals via 3D-CNN with Ensemble,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0705,10.3390/brainsci13070977,Subject-Independent EEG Emotion Recognition Based on Genetically Optimized Projection Dictionar,include-candidate,EEG cross-subject emotion (journal),EEG-0087,DOI
+SCR-0706,10.3390/brainsci13091326,Cross-Sensory EEG Emotion Recognition with Filter Bank Riemannian Feature and Adversarial Domai,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0707,10.3390/brainsci14030271,Subject-Independent Emotion Recognition Based on EEG Frequency Band Features and Self-Adaptive ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0708,10.3390/brainsci14040344,MES-CTNet: A Novel Capsule Transformer Network Base on a Multi-Domain Feature Map for Electroen,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0709,10.3390/brainsci15060615,EEG Emotion Recognition Using AttGraph: A Multi-Dimensional Attention-Based Dynamic Graph Convo,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0710,10.3390/brainsci15111167,Objective Emotion Assessment Using a Triple Attention Network for an EEG-Based Brain-Computer I,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0711,10.3390/brainsci16010041,Deep Learning-Based EEG Emotion Recognition: A Review,exclude,review,,
+SCR-0712,10.3390/brainsci16010084,TSCL-LwF: A Cross-Subject Emotion Recognition Model via Multi-Scale CNN and Incremental Learnin,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0713,10.3390/brainsci16020145,EEG-fNIRS Cross-Subject Emotion Recognition Based on Attention Graph Isomorphism Network and Co,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0714,10.3390/brainsci16050507,Bi-Hemispheric Adversarial Domain Adaptation Neural Network for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0715,10.3390/diagnostics16010144,Evaluating the Impact of Demographic Factors on Subject-Independent EEG-Based Emotion Recogniti,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0716,10.3390/e24050577,Semi-Supervised Cross-Subject Emotion Recognition Based on Stacked Denoising Autoencoder Archit,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0717,10.3390/e24050705,Multi-Classifier Fusion Based on MI-SFFS for Cross-Subject Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0718,10.3390/e24091281,Cross-Subject Emotion Recognition Using Fused Entropy Features of EEG,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0719,10.3390/e27090986,Cross-Subject EEG Emotion Recognition Using SSA-EMS Algorithm for Feature Extraction,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0720,10.3390/electronics11040651,Cross-Day EEG-Based Emotion Recognition Using Transfer Component Analysis,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0721,10.3390/electronics12112359,Study on Driver Cross-Subject Emotion Recognition Based on Raw Multi-Channels EEG Data,include-candidate,EEG cross-subject emotion (journal),EEG-0169,DOI
+SCR-0722,10.3390/electronics14244833,Coarse-to-Fine Open-Set Semantic Adaptation for EEG Emotion Recognition in 6G-Oriented Semantic,include-candidate,EEG cross-subject emotion (journal),EEG-0130,DOI
+SCR-0723,10.3390/electronics15101971,Cognitive-Inspired Hierarchical Learning Framework for Cross-Dataset EEG-Based Emotion Recognit,include-candidate,EEG cross-subject emotion (journal),EEG-0131,DOI
+SCR-0724,10.3390/electronics8091039,Anxiety Level Recognition for Virtual Reality Therapy System Using Physiological Signals,unclear-needs-fulltext,anxiety via physiological; modality unclear,,
+SCR-0725,10.3390/fi11050105,Combining facial expressions and electroencephalography to enhance emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0375,DOI
+SCR-0726,10.3390/fractalfract9090585,A Blind Few-Shot Learning for Multimodal-Biological Signals with Fractal Dimension Estimation,unclear-needs-fulltext,multimodal biological few-shot; construct unclear,,
+SCR-0727,10.3390/info13110550,Multimodal EEG Emotion Recognition Based on the Attention Recurrent Graph Convolutional Network,include-candidate,EEG cross-subject emotion (journal),EEG-0420,DOI
+SCR-0728,10.3390/info16070560,CMHFE-DAN: A Transformer-Based Feature Extractor with Domain Adaptation for EEG-Based Emotion R,include-candidate,EEG cross-subject emotion (journal),EEG-0068,DOI
+SCR-0729,10.3390/info17030257,MCF-SCA: A Multi-Scale Spatio-Temporal Convolution and Multi-Order Gated Spatial-Channel Aggreg,include-candidate,EEG cross-subject emotion (journal),EEG-0414,DOI
+SCR-0730,10.3390/math13010087,EEG-RegNet: Regressive Emotion Recognition in Continuous VAD Space Using EEG Signals,include-candidate,EEG cross-subject emotion (journal),EEG-0390,DOI
+SCR-0731,10.3390/math14030474,Multi-Database EEG Integration for Subject-Independent Emotion Recognition in Brain-Computer In,include-candidate,EEG cross-subject emotion (journal),EEG-0416,DOI
+SCR-0732,10.3390/math14081348,MSResBiMamba: A Deep Cascaded Architecture for EEG Signal Decoding,unclear-needs-fulltext,generic EEG signal decoding,,
+SCR-0733,10.3390/s16101558,ReliefF-Based EEG Sensor Selection Methods for Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0734,10.3390/s17051014,"A Fast, Efficient Domain Adaptation Technique for Cross-Domain Electroencephalography(EEG)-Base",include-candidate,EEG cross-subject emotion (journal),,
+SCR-0735,10.3390/s19030522,Investigating EEG Patterns for Dual-Stimuli Induced Human Fear Emotional State,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0736,10.3390/s20072034,Investigating the Use of Pretrained Convolutional Neural Network on Cross-Subject and Cross-Dat,include-candidate,EEG cross-subject emotion (journal),EEG-0115,DOI
+SCR-0737,10.3390/s20164551,CNN and LSTM-Based Emotion Charting Using Physiological Signals,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0738,10.3390/s20185328,FusionSense: Emotion Classification Using Feature Fusion of Multimodal Data and Deep Learning i,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0739,10.3390/s20236719,Interpretable Cross-Subject EEG-Based Emotion Recognition Using Channel-Wise Features†,include-candidate,EEG cross-subject emotion (journal),EEG-0057,DOI
+SCR-0740,10.3390/s21051678,A Comparative Study of Window Size and Channel Arrangement on EEG-Emotion Recognition Using Dee,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0741,10.3390/s21051792,Learning Subject-Generalized Topographical EEG Embeddings Using Deep Variational  Autoencoders ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0742,10.3390/s21103414,Predicting Exact Valence and Arousal Values from EEG,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0743,10.3390/s21155135,Affective Computing on Machine Learning-Based Emotion Recognition Using a Self-Made EEG Device,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0744,10.3390/s22062241,An Unsupervised Deep-Transfer-Learning-Based Motor Imagery EEG Classification  Scheme for Brain,exclude,off-topic: motor imagery,,
+SCR-0745,10.3390/s22218198,Graph Theoretical Analysis of EEG Functional Connectivity Patterns and Fusion with Physiologica,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0746,10.3390/s22218250,Multi-Kernel Temporal and Spatial Convolution for EEG-Based Emotion  Classification.,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0747,10.3390/s23041917,Emotion Classification from Multi-Band Electroencephalogram Data Using Dynamic Simplifying Grap,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0748,10.3390/s24061979,FC-TFS-CGRU: A Temporal-Frequency-Spatial Electroencephalography Emotion Recognition Model Base,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0749,10.3390/s24113464,EEG Emotion Recognition Network Based on Attention and Spatiotemporal Convolution,include-candidate,EEG cross-subject emotion (journal),EEG-0110,DOI
+SCR-0750,10.3390/s24237690,An Empirical Model-Based Algorithm for Removing Motion-Caused Artifacts in Motor  Imagery EEG D,exclude,off-topic: motor imagery artifact removal,,
+SCR-0751,10.3390/s25051293,"Transformers in EEG Analysis: A Review of Architectures and Applications in Motor Imagery, Seiz",exclude,review (transformers in EEG),,
+SCR-0752,10.3390/s25164989,Integrating Cortical Source Reconstruction and Adversarial Learning for EEG  Classification.,unclear-needs-fulltext,cortical-source EEG classification; construct unclear,,
+SCR-0753,10.3390/s25185718,Attention-Based Transfer Enhancement Network for Cross-Corpus EEG Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0754,10.3390/s25237262,Traditional Machine Learning Outperforms EEGNet for Consumer-Grade EEG Emotion Recognition: A C,include-candidate,EEG cross-subject emotion (journal),EEG-0081,DOI
+SCR-0755,10.3390/s26031074,Decoding Non-Invasive Electroencephalography Signal via a Two-Discriminator Adversarial Network,unclear-needs-fulltext,EEG decoding adversarial; construct unclear,,
+SCR-0756,10.3390/s26041133,Enhanced EEG Emotion Recognition Using MIMO-Based Denoising and Band-Wise Attention Graph Neura,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0757,10.3390/s26103217,A Supervised Contrastive Variational Autoencoder with Probabilistic Latent Alignment for Cross-,include-candidate,EEG cross-subject emotion (journal),EEG-0107,DOI
+SCR-0758,10.3390/sym11050683,Multiple Transferable Recursive Feature Elimination Technique for Emotion Recognition Based on ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0759,10.3390/sym17111868,Decoding Self-Imagined Emotions from EEG Signals Using Machine Learning for Affective BCI Syste,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0760,10.3390/systems10020047,Coupled Projection Transfer Metric Learning for Cross-Session Emotion Recognition from EEG,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0761,10.3390/systems10040111,Transfer EEG Emotion Recognition by Combining Semi-Supervised Regression with Bipartite Graph L,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0762,10.3390/systems10060236,EEG-Based Emotion Recognition by Retargeted Semi-Supervised Regression with Robust Weights,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0763,10.34133/cbsystems.0088,Adaptive Spatial-Temporal Aware Graph Learning for EEG-Based Emotion Recognition,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0764,10.3758/s13415-026-01418-0,"Emotion detection unveiled: A cognitive-computational synthesis of physiological models, machin",exclude,cognitive-computational synthesis/review,,
+SCR-0765,10.3923/jeasci.2018.2137.2144,Empirical analysis of intra vs. Inter-subject variability in VR EEG-based emotion modelling,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0766,10.3934/mbe.2023505,Semi-supervised regression with adaptive graph learning for EEG-based emotion recognition,include-candidate,EEG cross-subject emotion (journal),EEG-0437,DOI
+SCR-0767,10.3934/mbe.2024210,Cross-subject EEG-based emotion recognition through dynamic optimization of random forest with ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0768,10.4103/jmss.jmss\_59\_22,An emotion recognition embedded system using a lightweight deep learning model,include-candidate,EEG cross-subject emotion (journal),EEG-0372,DOI
+SCR-0769,10.4114/intartif.vol28iss75pp170-185,Recurrence Quantification Analysis (RQA) Features vs. Traditional EEG Features for Alzheimer's ,exclude,off-topic: Alzheimer's,,
+SCR-0770,10.5573/ieiespc.2024.13.1.61,Neuro-facial Fusion for Emotion AI: Improved Federated Learning GAN for Collaborative Multimoda,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0771,10.5607/en25011,Domain-generalized Deep Learning for Improved Subject-independent Emotion Recognition Based on ,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0772,10.56979/1002/2026/1222,Synergistic Fusion of Clinical Interview EEG and Video for Depression Detection: A Cross-Modal ,exclude,off-topic: depression detection,,
+SCR-0773,10.7717/peerj-cs.2065,"A comprehensive review of deep learning in EEG-based emotion recognition: classifications, tren",exclude,comprehensive review,,
+SCR-0774,10.7717/peerj-cs.2649,Improved BCI calibration in multimodal emotion recognition using heterogeneous adversarial tran,include-candidate,EEG cross-subject emotion (journal),,
+SCR-0775,,IMPROVING ACCURACY IN EMOTION CLASSIFICATION USING GAME THEORY AND MULTI-PHYSIOLOGICAL SIGNALS,unclear-needs-fulltext,multi-physiological emotion; EEG unclear,,
+SCR-0776,,A DETAILED REVIEW ON MULTI-MODALITY BASED EMOTION DETECTION WITH PHYSIOLOGICAL SIGNALS USING DE,exclude,detailed review,,
+SCR-0777,,CMAC-based computational model of affects (CCMA) from self-organizing feature mapping weights f,unclear-needs-fulltext,computational model of affect; modality unclear,,

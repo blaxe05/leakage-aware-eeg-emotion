@@ -1,0 +1,30 @@
+SUPPLEMENT SNAPSHOT
+===================
+
+Snapshot tag : supplement-2026-07-05
+Data frozen  : 2026-07-05
+Packaged     : 2026-07-30
+Target venue: Neurocomputing
+
+Frozen corpus state
+-------------------
+Active included studies      : 397 (404 before the December 2026 audit)
+Active result rows           : 661 (672 before the December 2026 audit)
+Meta-eligible studies        : 98
+Meta-eligible result rows    : 198
+
+Adjudication state
+------------------
+Independent reviewer verification and consensus adjudication are complete.
+Three records were removed from active analysis: EEG-0041, EEG-0096, and the
+duplicate EEG-0104, which was superseded by published record EEG-0350.
+
+The 4 December 2026 revision retains the quantitative analysis inputs from
+the September revision. It adds a linked screening audit, clarifies extraction
+provenance, and updates the display rules for descriptive performance figures.
+
+The 5 December 2026 revision applies the study-selection audit
+(06_code/apply_selection_audit_corrections_20261205.py): five duplicate study
+entries merged, EEG-0356 and EEG-0282 removed as ineligible, and bibliographic
+metadata corrected. No meta-eligible row changed, and every pooled estimate in
+05_meta_analysis/meta_results.csv is identical to the September revision.

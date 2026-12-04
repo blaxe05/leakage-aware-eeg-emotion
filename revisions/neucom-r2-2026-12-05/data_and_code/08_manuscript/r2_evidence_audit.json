@@ -1,0 +1,45 @@
+{
+  "screened": 777,
+  "independent_human_decisions": 777,
+  "agreement": 634,
+  "kappa": 0.431791,
+  "consensus_retained": 647,
+  "initial_exclusions_among_retained": 49,
+  "project_pass_miss_percent": 7.5734,
+  "project_by_consensus": [
+    {
+      "project_decision": "exclude",
+      "consensus_decision": "exclude",
+      "count": 74
+    },
+    {
+      "project_decision": "exclude",
+      "consensus_decision": "include-candidate",
+      "count": 29
+    },
+    {
+      "project_decision": "exclude",
+      "consensus_decision": "unclear-needs-fulltext",
+      "count": 20
+    },
+    {
+      "project_decision": "include-candidate",
+      "consensus_decision": "exclude",
+      "count": 56
+    },
+    {
+      "project_decision": "include-candidate",
+      "consensus_decision": "include-candidate",
+      "count": 572
+    },
+    {
+      "project_decision": "include-candidate",
+      "consensus_decision": "unclear-needs-fulltext",
+      "count": 26
+    }
+  ],
+  "full_text_accessed_result_verification_incomplete_rows": 90,
+  "distinct_papers_with_incomplete_result_checks": 86,
+  "incomplete_rows_with_standalone_numeric_value": 10,
+  "meta_eligible_rows_with_incomplete_result_checks": 0
+}

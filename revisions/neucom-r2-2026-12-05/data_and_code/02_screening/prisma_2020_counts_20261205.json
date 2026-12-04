@@ -1,0 +1,50 @@
+{
+  "databases": {
+    "IEEE Xplore": 251,
+    "Web of Science": 656,
+    "Scopus": 616,
+    "PubMed": 141
+  },
+  "records_identified": 1664,
+  "duplicates_removed": 887,
+  "records_screened": 777,
+  "records_excluded_title_abstract": 130,
+  "title_abstract_exclusions_reinstated_at_full_text": [
+    "EEG-0054",
+    "EEG-0141",
+    "EEG-0220",
+    "EEG-0415"
+  ],
+  "reports_sought": 647,
+  "reports_not_retrieved": 132,
+  "reports_not_retrieved_reasons": {
+    "subscription access unavailable": 74,
+    "full text not obtained during the project": 56,
+    "stored file was a different paper": 2
+  },
+  "reports_assessed": 515,
+  "reports_assessed_before_freeze_and_included": 375,
+  "reports_assessed_in_post_freeze_audit": 140,
+  "reports_excluded_full_text": 25,
+  "reports_excluded_reasons": {
+    "subject-dependent-only": 11,
+    "not-eeg": 2,
+    "off-task": 7,
+    "insufficient-info": 3,
+    "non-primary-study": 1,
+    "no-subject-separation": 1
+  },
+  "eligible_reports_not_synthesized": 115,
+  "studies_from_databases": 379,
+  "other_methods_studies": 18,
+  "other_methods_sources": {
+    "authors' or user-supplied PDF collection": 5,
+    "arXiv / web search": 11,
+    "Europe PMC full-text search": 2
+  },
+  "other_methods_abstract_only": 3,
+  "studies_included_qualitative": 397,
+  "result_rows_qualitative": 661,
+  "studies_meta_eligible": 98,
+  "rows_meta_eligible": 198
+}

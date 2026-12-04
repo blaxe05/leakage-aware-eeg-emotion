@@ -1,0 +1,7 @@
+dataset_task,target_access_protocol,added_studies,k_primary,pooled_primary,hk_lo_primary,hk_hi_primary,k_with_reinstated,pooled_with_reinstated,hk_lo_with_reinstated,hk_hi_with_reinstated,i2_with_reinstated
+DEAP | arousal (binary),inductive/no-target,EEG-0041,3,67.78,48.94,86.61,4,67.98,58.17,77.79,94.5
+DEAP | valence (binary),inductive/no-target,EEG-0041,2,71.34,71.18,71.49,3,69.54,62.11,76.97,87.55
+MAHNOB-HCI | arousal (binary),inductive/no-target,EEG-0041,0,,,,1,,,,
+MAHNOB-HCI | valence (binary),inductive/no-target,EEG-0041,0,,,,1,,,,
+SEED | 3-class,transductive-UDA,EEG-0096,56,89.07,87.5,90.64,57,89.08,87.54,90.62,91.1
+SEED-IV | 4-class,transductive-UDA,EEG-0096,39,75.38,73.11,77.64,40,75.42,73.21,77.63,94.02

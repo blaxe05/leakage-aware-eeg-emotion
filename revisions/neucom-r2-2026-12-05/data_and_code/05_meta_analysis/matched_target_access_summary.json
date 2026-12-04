@@ -1,0 +1,13 @@
+{
+  "analysis": "descriptive same-backbone adaptation ablations",
+  "eligible_studies": 3,
+  "reported_contrasts": 9,
+  "positive_contrasts": 9,
+  "contrast_median_difference_pp": 6.24,
+  "contrast_min_difference_pp": 1.62,
+  "contrast_max_difference_pp": 9.76,
+  "study_mean_min_pp": 4.7,
+  "study_mean_max_pp": 6.66,
+  "pooled_effect": null,
+  "reason_not_pooled": "Within-report contrasts are dependent, paired uncertainty was unavailable, and no comparator documented a strict no-target boundary across all stages."
+}

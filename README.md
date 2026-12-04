@@ -20,11 +20,23 @@ aggregate results or publicly released benchmark descriptions.
 
 | Quantity | Value |
 |---|---:|
-| Active included studies (full-text verified) | 404 |
-| Extracted result rows | 672 |
+| Active included studies (full-text verified) | 397 (404 before the December 2026 audit) |
+| Extracted result rows | 661 (672 before the December 2026 audit) |
 | Meta-eligible studies | 98 |
 | Meta-eligible result rows | 198 |
 | Public benchmarks covered | 11 |
+
+## Revision 2 package (5 December 2026)
+
+The complete Revision 2 supplementary package is in
+[`revisions/neucom-r2-2026-12-05/`](revisions/neucom-r2-2026-12-05/) and is attached to the
+release `neucom-r2-2026-12-05`. It adds a study-selection audit with a complete PRISMA 2020 flow
+(both database and other-methods columns), the accuracy of the language-model screening pass against
+independent human screening, a clearly labeled reconstruction of the screening instruction, and a
+sensitivity analysis for two studies removed without a recorded reason. The audit merged five
+duplicate study entries and removed two ineligible studies; **no pooled estimate changed**. Run the
+package from `revisions/neucom-r2-2026-12-05/data_and_code/` following its `06_code/RUN.md`.
+The top-level folders below hold the September 2026 (Revision 1) snapshot.
 
 ## Repository layout
 

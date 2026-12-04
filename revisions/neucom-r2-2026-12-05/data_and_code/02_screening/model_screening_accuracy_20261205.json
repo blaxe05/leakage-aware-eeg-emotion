@@ -1,0 +1,74 @@
+{
+  "model": "Claude Opus 4.8 (Anthropic); title/abstract decisions archived unedited",
+  "reference_standard": "adjudicated title/abstract consensus (advance = include-candidate or unclear)",
+  "verification_set": "all 777 deduplicated records, independently double-screened by a human reviewer blinded to the model decision",
+  "manual_review": {
+    "title_abstract_records_human_screened": "777/777",
+    "records_adjudicated": 143,
+    "extraction_rows_independently_reviewed": "202/202 initial meta-analysis candidate rows"
+  },
+  "record_level_model": {
+    "true_advance": 598,
+    "false_exclude": 49,
+    "false_advance": 56,
+    "true_exclude": 74,
+    "false_negative_rate": 0.07573415765069552,
+    "sensitivity": 0.9242658423493045,
+    "specificity": 0.5692307692307692,
+    "ppv": 0.9143730886850153,
+    "npv": 0.6016260162601627,
+    "accuracy": 0.8648648648648649,
+    "cohen_kappa_binary": 0.5043468751708681
+  },
+  "record_level_human_reviewer": {
+    "true_advance": 644,
+    "false_exclude": 3,
+    "false_advance": 10,
+    "true_exclude": 120,
+    "false_negative_rate": 0.00463678516228748,
+    "sensitivity": 0.9953632148377125,
+    "specificity": 0.9230769230769231,
+    "ppv": 0.9847094801223242,
+    "npv": 0.975609756097561,
+    "accuracy": 0.9832689832689833,
+    "cohen_kappa_binary": 0.9386334226402027
+  },
+  "model_vs_human_kappa_binary": 0.44942940255090613,
+  "model_vs_human_kappa_three_class": 0.431791,
+  "false_excludes_by_consensus_class": {
+    "include-candidate": 29,
+    "unclear-needs-fulltext": 20
+  },
+  "study_level": {
+    "included_studies_from_database_records": 379,
+    "missed_by_model_alone": 15,
+    "missed_by_model_alone_rate": 0.0395778364116095,
+    "missed_by_model_alone_ids": [
+      "EEG-0008",
+      "EEG-0218",
+      "EEG-0226",
+      "EEG-0252",
+      "EEG-0253",
+      "EEG-0254",
+      "EEG-0255",
+      "EEG-0258",
+      "EEG-0279",
+      "EEG-0281",
+      "EEG-0306",
+      "EEG-0312",
+      "EEG-0333",
+      "EEG-0335",
+      "EEG-0360"
+    ],
+    "missed_by_model_recovered_by_human": 15,
+    "missed_by_human_reviewer_alone": 6,
+    "excluded_by_consensus_recovered_at_full_text": [
+      "EEG-0054",
+      "EEG-0141",
+      "EEG-0220",
+      "EEG-0415"
+    ],
+    "of_which_advanced_by_model": 4
+  },
+  "prompt_archived": false
+}

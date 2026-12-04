@@ -1,0 +1,778 @@
+record_id,model_decision,independent_reviewer_decision,consensus_decision,included_paper_id,final_outcome
+SCR-0001,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0002,include-candidate,include-candidate,include-candidate,EEG-0395,included
+SCR-0003,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0004,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0005,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0006,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0007,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0008,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0009,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0010,include-candidate,include-candidate,include-candidate,EEG-0170,included
+SCR-0011,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0012,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0013,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0014,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0015,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0016,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0017,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0018,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0019,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0020,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0021,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0022,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0023,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0024,include-candidate,include-candidate,include-candidate,EEG-0440,included
+SCR-0025,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0026,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0027,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0028,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0029,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0030,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0031,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0032,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0033,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0034,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0035,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0036,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0037,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0038,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0039,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0040,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0041,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0042,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0043,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0044,include-candidate,include-candidate,include-candidate,EEG-0108,included
+SCR-0045,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0046,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0047,include-candidate,include-candidate,include-candidate,EEG-0150,included
+SCR-0048,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0049,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0050,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0051,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0052,include-candidate,include-candidate,include-candidate,EEG-0392,included
+SCR-0053,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0054,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0055,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0056,include-candidate,include-candidate,include-candidate,EEG-0171,included
+SCR-0057,known-in-corpus,include-candidate,include-candidate,EEG-0065,included
+SCR-0058,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0059,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0060,include-candidate,exclude,include-candidate,EEG-0117,included
+SCR-0061,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0062,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0063,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0064,include-candidate,include-candidate,include-candidate,EEG-0147,included
+SCR-0065,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0066,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0067,include-candidate,include-candidate,include-candidate,EEG-0393,included
+SCR-0068,include-candidate,exclude,exclude,EEG-0415,excluded at title/abstract; included after full-text check
+SCR-0069,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0070,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0071,include-candidate,include-candidate,include-candidate,EEG-0126,included
+SCR-0072,include-candidate,include-candidate,include-candidate,EEG-0154,included
+SCR-0073,include-candidate,include-candidate,include-candidate,EEG-0135,included
+SCR-0074,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0075,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0076,include-candidate,include-candidate,include-candidate,EEG-0144,included
+SCR-0077,include-candidate,include-candidate,include-candidate,EEG-0143,included
+SCR-0078,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0079,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0080,include-candidate,include-candidate,include-candidate,EEG-0125,included
+SCR-0081,include-candidate,include-candidate,include-candidate,EEG-0156,included
+SCR-0082,include-candidate,include-candidate,include-candidate,EEG-0158,included
+SCR-0083,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0084,include-candidate,include-candidate,include-candidate,EEG-0155,included
+SCR-0085,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0086,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0087,known-in-corpus,exclude,exclude,EEG-0054,excluded at title/abstract; included after full-text check
+SCR-0088,include-candidate,include-candidate,include-candidate,EEG-0129,included
+SCR-0089,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0090,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0091,include-candidate,include-candidate,include-candidate,EEG-0165,included
+SCR-0092,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0093,include-candidate,include-candidate,include-candidate,EEG-0119,included
+SCR-0094,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0095,include-candidate,include-candidate,include-candidate,EEG-0168,included
+SCR-0096,include-candidate,exclude,include-candidate,,not retrieved
+SCR-0097,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0098,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0099,include-candidate,exclude,exclude,EEG-0141,excluded at title/abstract; included after full-text check
+SCR-0100,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0101,include-candidate,include-candidate,include-candidate,EEG-0162,included
+SCR-0102,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0103,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0104,include-candidate,include-candidate,include-candidate,EEG-0153,included
+SCR-0105,known-in-corpus,include-candidate,include-candidate,EEG-0077,included
+SCR-0106,known-in-corpus,include-candidate,include-candidate,EEG-0067,included
+SCR-0107,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0108,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0109,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0110,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0111,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0112,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0113,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0114,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0115,known-in-corpus,include-candidate,include-candidate,EEG-0070,included
+SCR-0116,include-candidate,include-candidate,include-candidate,EEG-0161,included
+SCR-0117,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0118,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0119,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0120,include-candidate,include-candidate,include-candidate,EEG-0123,included
+SCR-0121,include-candidate,include-candidate,include-candidate,EEG-0132,included
+SCR-0122,include-candidate,include-candidate,include-candidate,EEG-0163,included
+SCR-0123,include-candidate,include-candidate,include-candidate,EEG-0137,included
+SCR-0124,include-candidate,include-candidate,include-candidate,EEG-0122,included
+SCR-0125,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0126,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0127,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (not-eeg)
+SCR-0128,include-candidate,include-candidate,include-candidate,EEG-0128,included
+SCR-0129,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0130,include-candidate,include-candidate,include-candidate,EEG-0159,included
+SCR-0131,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0132,include-candidate,include-candidate,include-candidate,EEG-0124,included
+SCR-0133,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (off-task)
+SCR-0134,include-candidate,include-candidate,include-candidate,EEG-0139,included
+SCR-0135,include-candidate,include-candidate,include-candidate,EEG-0140,included
+SCR-0136,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0137,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0138,include-candidate,include-candidate,include-candidate,EEG-0167,included
+SCR-0139,include-candidate,include-candidate,include-candidate,EEG-0114,included
+SCR-0140,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0141,include-candidate,include-candidate,include-candidate,EEG-0151,included
+SCR-0142,include-candidate,include-candidate,include-candidate,EEG-0127,included
+SCR-0143,include-candidate,include-candidate,include-candidate,EEG-0145,included
+SCR-0144,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0145,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0146,include-candidate,include-candidate,include-candidate,EEG-0160,included
+SCR-0147,include-candidate,include-candidate,include-candidate,EEG-0093,included
+SCR-0148,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0149,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,EEG-0116,included
+SCR-0150,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0151,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0152,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0153,known-in-corpus,include-candidate,include-candidate,EEG-0059,included
+SCR-0154,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0155,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0156,include-candidate,include-candidate,include-candidate,EEG-0134,included
+SCR-0157,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0158,include-candidate,include-candidate,include-candidate,EEG-0136,included
+SCR-0159,include-candidate,unclear-needs-fulltext,exclude,,excluded at title/abstract
+SCR-0160,include-candidate,include-candidate,include-candidate,EEG-0149,included
+SCR-0161,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0162,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0163,include-candidate,include-candidate,include-candidate,EEG-0047,included
+SCR-0164,include-candidate,include-candidate,include-candidate,EEG-0152,included
+SCR-0165,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0166,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0167,exclude,include-candidate,exclude,,excluded at title/abstract
+SCR-0168,include-candidate,include-candidate,include-candidate,EEG-0164,included
+SCR-0169,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0170,include-candidate,include-candidate,include-candidate,EEG-0146,included
+SCR-0171,include-candidate,include-candidate,include-candidate,EEG-0166,included
+SCR-0172,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0173,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0174,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0175,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0176,include-candidate,include-candidate,include-candidate,EEG-0142,included
+SCR-0177,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0178,known-in-corpus,include-candidate,include-candidate,EEG-0053,included
+SCR-0179,include-candidate,include-candidate,include-candidate,EEG-0374,included
+SCR-0180,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0181,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0182,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0183,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0184,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0185,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0186,exclude,include-candidate,exclude,,excluded at title/abstract
+SCR-0187,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0188,exclude,include-candidate,exclude,,excluded at title/abstract
+SCR-0189,include-candidate,include-candidate,include-candidate,EEG-0423,included
+SCR-0190,include-candidate,include-candidate,include-candidate,EEG-0401,included
+SCR-0191,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0192,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0193,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0194,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0195,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0196,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0197,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0198,exclude,unclear-needs-fulltext,include-candidate,,not retrieved
+SCR-0199,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0200,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0201,include-candidate,include-candidate,include-candidate,EEG-0407,included
+SCR-0202,include-candidate,include-candidate,include-candidate,EEG-0424,included
+SCR-0203,include-candidate,include-candidate,include-candidate,EEG-0389,included
+SCR-0204,include-candidate,include-candidate,include-candidate,EEG-0434,included
+SCR-0205,include-candidate,include-candidate,include-candidate,EEG-0410,included
+SCR-0206,include-candidate,include-candidate,include-candidate,EEG-0378,included
+SCR-0207,include-candidate,include-candidate,include-candidate,EEG-0435,included
+SCR-0208,include-candidate,include-candidate,include-candidate,EEG-0396,included
+SCR-0209,known-in-corpus,include-candidate,include-candidate,EEG-0079,included
+SCR-0210,include-candidate,include-candidate,include-candidate,EEG-0388,included
+SCR-0211,known-in-corpus,include-candidate,include-candidate,EEG-0017,included
+SCR-0212,include-candidate,include-candidate,include-candidate,EEG-0377,included
+SCR-0213,include-candidate,include-candidate,include-candidate,EEG-0379,included
+SCR-0214,include-candidate,include-candidate,include-candidate,EEG-0403,included
+SCR-0215,include-candidate,include-candidate,include-candidate,EEG-0397,included
+SCR-0216,include-candidate,include-candidate,include-candidate,EEG-0413,included
+SCR-0217,include-candidate,include-candidate,include-candidate,EEG-0436,included
+SCR-0218,include-candidate,include-candidate,include-candidate,EEG-0404,included
+SCR-0219,include-candidate,include-candidate,include-candidate,EEG-0442,included
+SCR-0220,include-candidate,include-candidate,include-candidate,EEG-0445,included
+SCR-0221,include-candidate,include-candidate,include-candidate,EEG-0418,included
+SCR-0222,include-candidate,include-candidate,include-candidate,EEG-0383,included
+SCR-0223,include-candidate,include-candidate,include-candidate,EEG-0412,included
+SCR-0224,include-candidate,include-candidate,include-candidate,EEG-0444,included
+SCR-0225,include-candidate,include-candidate,include-candidate,EEG-0438,included
+SCR-0226,include-candidate,include-candidate,include-candidate,EEG-0428,included
+SCR-0227,include-candidate,include-candidate,include-candidate,EEG-0402,included
+SCR-0228,include-candidate,include-candidate,include-candidate,EEG-0408,included
+SCR-0229,include-candidate,unclear-needs-fulltext,include-candidate,EEG-0400,included
+SCR-0230,exclude,unclear-needs-fulltext,exclude,,excluded at title/abstract
+SCR-0231,include-candidate,include-candidate,include-candidate,EEG-0385,included
+SCR-0232,include-candidate,include-candidate,include-candidate,EEG-0380,included
+SCR-0233,include-candidate,include-candidate,include-candidate,EEG-0441,included
+SCR-0234,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0235,include-candidate,include-candidate,include-candidate,EEG-0371,included
+SCR-0236,include-candidate,include-candidate,include-candidate,EEG-0422,included
+SCR-0237,include-candidate,include-candidate,include-candidate,EEG-0382,included
+SCR-0238,include-candidate,include-candidate,include-candidate,EEG-0429,included
+SCR-0239,include-candidate,include-candidate,include-candidate,EEG-0376,included
+SCR-0240,exclude,include-candidate,exclude,,excluded at title/abstract
+SCR-0241,include-candidate,include-candidate,include-candidate,EEG-0405,included
+SCR-0242,include-candidate,include-candidate,include-candidate,EEG-0432,included
+SCR-0243,include-candidate,include-candidate,include-candidate,EEG-0384,included
+SCR-0244,include-candidate,include-candidate,include-candidate,EEG-0427,included
+SCR-0245,include-candidate,include-candidate,include-candidate,EEG-0443,included
+SCR-0246,include-candidate,include-candidate,include-candidate,EEG-0386,included
+SCR-0247,include-candidate,include-candidate,include-candidate,EEG-0369,included
+SCR-0248,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0249,known-in-corpus,include-candidate,include-candidate,EEG-0063,included
+SCR-0250,include-candidate,include-candidate,include-candidate,EEG-0426,included
+SCR-0251,known-in-corpus,include-candidate,include-candidate,EEG-0086,included
+SCR-0252,include-candidate,include-candidate,include-candidate,EEG-0430,included
+SCR-0253,exclude,unclear-needs-fulltext,include-candidate,,not retrieved
+SCR-0254,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0255,include-candidate,include-candidate,include-candidate,EEG-0398,included
+SCR-0256,include-candidate,include-candidate,include-candidate,EEG-0433,included
+SCR-0257,include-candidate,include-candidate,include-candidate,EEG-0419,included
+SCR-0258,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0259,include-candidate,include-candidate,include-candidate,EEG-0431,included
+SCR-0260,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0261,include-candidate,include-candidate,include-candidate,EEG-0368,included
+SCR-0262,include-candidate,include-candidate,include-candidate,EEG-0425,included
+SCR-0263,include-candidate,include-candidate,include-candidate,EEG-0439,included
+SCR-0264,include-candidate,include-candidate,include-candidate,EEG-0381,included
+SCR-0265,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0266,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0267,include-candidate,include-candidate,include-candidate,EEG-0370,included
+SCR-0268,include-candidate,include-candidate,include-candidate,EEG-0446,included
+SCR-0269,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0270,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0271,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0272,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0273,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0274,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0275,include-candidate,unclear-needs-fulltext,exclude,,excluded at title/abstract
+SCR-0276,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0277,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0278,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0279,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0280,include-candidate,include-candidate,include-candidate,EEG-0172,included
+SCR-0281,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0282,known-in-corpus,include-candidate,include-candidate,EEG-0088,included
+SCR-0283,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0284,include-candidate,include-candidate,include-candidate,EEG-0173,included
+SCR-0285,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0286,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0287,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0288,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0289,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0290,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0291,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0292,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0293,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0294,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0295,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0296,exclude,include-candidate,exclude,,excluded at title/abstract
+SCR-0297,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0298,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0299,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0300,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0301,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0302,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0303,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0304,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0305,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0306,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0307,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0308,known-in-corpus,include-candidate,include-candidate,EEG-0035,included
+SCR-0309,include-candidate,include-candidate,include-candidate,EEG-0399,included
+SCR-0310,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0311,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0312,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0313,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0314,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0315,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0316,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0317,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0318,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0319,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0320,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0321,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0322,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0323,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0324,include-candidate,include-candidate,include-candidate,EEG-0138,included
+SCR-0325,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0326,include-candidate,include-candidate,include-candidate,EEG-0411,included
+SCR-0327,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0328,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0329,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0330,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0331,include-candidate,include-candidate,include-candidate,EEG-0215,included
+SCR-0332,include-candidate,include-candidate,include-candidate,EEG-0284,included
+SCR-0333,include-candidate,include-candidate,include-candidate,EEG-0251,included
+SCR-0334,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0335,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0336,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0337,include-candidate,include-candidate,include-candidate,EEG-0256,included
+SCR-0338,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0339,include-candidate,include-candidate,include-candidate,EEG-0121,included
+SCR-0340,include-candidate,include-candidate,include-candidate,EEG-0247,included
+SCR-0341,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0342,include-candidate,include-candidate,include-candidate,EEG-0316,included
+SCR-0343,include-candidate,include-candidate,include-candidate,EEG-0223,included
+SCR-0344,include-candidate,include-candidate,include-candidate,EEG-0259,included
+SCR-0345,include-candidate,include-candidate,include-candidate,EEG-0285,included
+SCR-0346,include-candidate,include-candidate,include-candidate,EEG-0325,included
+SCR-0347,include-candidate,include-candidate,include-candidate,EEG-0264,included
+SCR-0348,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0349,exclude,include-candidate,exclude,,excluded at title/abstract
+SCR-0350,include-candidate,include-candidate,include-candidate,EEG-0365,included
+SCR-0351,exclude,unclear-needs-fulltext,exclude,,excluded at title/abstract
+SCR-0352,include-candidate,exclude,include-candidate,EEG-0222,included
+SCR-0353,include-candidate,include-candidate,include-candidate,EEG-0308,included
+SCR-0354,include-candidate,include-candidate,include-candidate,EEG-0228,included
+SCR-0355,include-candidate,include-candidate,include-candidate,EEG-0235,included
+SCR-0356,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0357,include-candidate,include-candidate,include-candidate,EEG-0331,included
+SCR-0358,include-candidate,include-candidate,include-candidate,EEG-0324,included
+SCR-0359,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0360,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0361,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0362,include-candidate,include-candidate,include-candidate,EEG-0313,included
+SCR-0363,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0364,include-candidate,include-candidate,include-candidate,EEG-0359,included
+SCR-0365,include-candidate,include-candidate,include-candidate,EEG-0328,included
+SCR-0366,include-candidate,include-candidate,include-candidate,EEG-0244,included
+SCR-0367,include-candidate,include-candidate,include-candidate,EEG-0234,included
+SCR-0368,include-candidate,include-candidate,include-candidate,EEG-0294,included
+SCR-0369,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0370,include-candidate,exclude,exclude,EEG-0220,excluded at title/abstract; included after full-text check
+SCR-0371,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0372,include-candidate,include-candidate,include-candidate,EEG-0347,included
+SCR-0373,exclude,include-candidate,include-candidate,EEG-0252,included
+SCR-0374,include-candidate,include-candidate,include-candidate,EEG-0321,included
+SCR-0375,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0376,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: excluded (insufficient-info)
+SCR-0377,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0378,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0379,include-candidate,include-candidate,include-candidate,EEG-0291,included
+SCR-0380,include-candidate,include-candidate,include-candidate,EEG-0326,included
+SCR-0381,exclude,include-candidate,include-candidate,,post-freeze audit: excluded (off-task)
+SCR-0382,include-candidate,include-candidate,include-candidate,EEG-0346,included
+SCR-0383,include-candidate,include-candidate,include-candidate,EEG-0238,included
+SCR-0384,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0385,include-candidate,include-candidate,include-candidate,EEG-0315,included
+SCR-0386,exclude,include-candidate,include-candidate,EEG-0333,included
+SCR-0387,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0388,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0389,include-candidate,include-candidate,include-candidate,EEG-0092,included
+SCR-0390,include-candidate,include-candidate,include-candidate,EEG-0240,included
+SCR-0391,include-candidate,include-candidate,include-candidate,EEG-0273,included
+SCR-0392,include-candidate,include-candidate,include-candidate,EEG-0355,included
+SCR-0393,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0394,include-candidate,include-candidate,include-candidate,EEG-0266,included
+SCR-0395,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0396,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0397,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0398,include-candidate,include-candidate,include-candidate,EEG-0293,included
+SCR-0399,include-candidate,include-candidate,include-candidate,EEG-0250,included
+SCR-0400,include-candidate,include-candidate,include-candidate,EEG-0361,included
+SCR-0401,include-candidate,include-candidate,include-candidate,EEG-0283,included
+SCR-0402,exclude,include-candidate,include-candidate,EEG-0279,included
+SCR-0403,include-candidate,include-candidate,include-candidate,EEG-0267,included
+SCR-0404,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0405,include-candidate,include-candidate,include-candidate,EEG-0099,included
+SCR-0406,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0407,include-candidate,include-candidate,include-candidate,EEG-0289,included
+SCR-0408,include-candidate,include-candidate,include-candidate,EEG-0278,included
+SCR-0409,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0410,include-candidate,include-candidate,include-candidate,EEG-0233,included
+SCR-0411,include-candidate,include-candidate,include-candidate,EEG-0216,included
+SCR-0412,include-candidate,include-candidate,include-candidate,EEG-0236,included
+SCR-0413,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0414,exclude,include-candidate,include-candidate,EEG-0306,included
+SCR-0415,include-candidate,include-candidate,include-candidate,EEG-0336,included
+SCR-0416,include-candidate,include-candidate,include-candidate,EEG-0276,included
+SCR-0417,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: excluded (off-task)
+SCR-0418,known-in-corpus,include-candidate,include-candidate,EEG-0005,included
+SCR-0419,known-in-corpus,include-candidate,include-candidate,EEG-0007,included
+SCR-0420,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0421,include-candidate,include-candidate,include-candidate,EEG-0366,included
+SCR-0422,include-candidate,include-candidate,include-candidate,EEG-0296,included
+SCR-0423,known-in-corpus,include-candidate,include-candidate,EEG-0002,included
+SCR-0424,include-candidate,include-candidate,include-candidate,EEG-0232,included
+SCR-0425,include-candidate,include-candidate,include-candidate,EEG-0341,included
+SCR-0426,known-in-corpus,include-candidate,include-candidate,EEG-0020,included
+SCR-0427,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0428,include-candidate,include-candidate,include-candidate,EEG-0310,included
+SCR-0429,include-candidate,include-candidate,include-candidate,EEG-0214,included
+SCR-0430,include-candidate,include-candidate,include-candidate,EEG-0340,included
+SCR-0431,include-candidate,include-candidate,include-candidate,EEG-0229,included
+SCR-0432,include-candidate,include-candidate,include-candidate,EEG-0364,included
+SCR-0433,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0434,include-candidate,include-candidate,include-candidate,EEG-0280,included
+SCR-0435,include-candidate,include-candidate,include-candidate,EEG-0305,included
+SCR-0436,include-candidate,include-candidate,include-candidate,EEG-0239,included
+SCR-0437,include-candidate,include-candidate,include-candidate,EEG-0298,included
+SCR-0438,include-candidate,include-candidate,include-candidate,EEG-0242,included
+SCR-0439,include-candidate,include-candidate,include-candidate,EEG-0354,included
+SCR-0440,known-in-corpus,include-candidate,include-candidate,EEG-0073,included
+SCR-0441,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0442,include-candidate,include-candidate,include-candidate,EEG-0353,included
+SCR-0443,include-candidate,include-candidate,include-candidate,EEG-0304,included
+SCR-0444,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0445,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0446,include-candidate,include-candidate,include-candidate,EEG-0227,included
+SCR-0447,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0448,include-candidate,include-candidate,include-candidate,EEG-0272,included
+SCR-0449,known-in-corpus,include-candidate,include-candidate,EEG-0060,included
+SCR-0450,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0451,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0452,include-candidate,include-candidate,include-candidate,EEG-0089,included
+SCR-0453,include-candidate,include-candidate,include-candidate,EEG-0327,included
+SCR-0454,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0455,include-candidate,include-candidate,include-candidate,EEG-0288,included
+SCR-0456,include-candidate,include-candidate,include-candidate,EEG-0292,included
+SCR-0457,include-candidate,include-candidate,include-candidate,EEG-0224,included
+SCR-0458,include-candidate,include-candidate,include-candidate,EEG-0113,included
+SCR-0459,include-candidate,include-candidate,include-candidate,EEG-0358,included
+SCR-0460,include-candidate,include-candidate,include-candidate,EEG-0286,included
+SCR-0461,include-candidate,include-candidate,include-candidate,EEG-0269,included
+SCR-0462,include-candidate,include-candidate,include-candidate,EEG-0097,included
+SCR-0463,include-candidate,include-candidate,include-candidate,EEG-0268,included
+SCR-0464,include-candidate,include-candidate,include-candidate,EEG-0322,included
+SCR-0465,include-candidate,include-candidate,include-candidate,EEG-0311,included
+SCR-0466,include-candidate,include-candidate,include-candidate,EEG-0270,included
+SCR-0467,exclude,unclear-needs-fulltext,unclear-needs-fulltext,EEG-0312,included
+SCR-0468,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (off-task)
+SCR-0469,include-candidate,include-candidate,include-candidate,EEG-0319,included
+SCR-0470,include-candidate,include-candidate,include-candidate,EEG-0351,included
+SCR-0471,include-candidate,include-candidate,include-candidate,EEG-0345,included
+SCR-0472,include-candidate,include-candidate,include-candidate,EEG-0102,included
+SCR-0473,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0474,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0475,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0476,exclude,include-candidate,include-candidate,,post-freeze audit: excluded (off-task)
+SCR-0477,include-candidate,include-candidate,include-candidate,EEG-0307,included
+SCR-0478,include-candidate,include-candidate,include-candidate,EEG-0342,included
+SCR-0479,include-candidate,include-candidate,include-candidate,EEG-0344,included
+SCR-0480,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0481,exclude,unclear-needs-fulltext,unclear-needs-fulltext,EEG-0360,included
+SCR-0482,include-candidate,include-candidate,include-candidate,EEG-0105,included
+SCR-0483,include-candidate,include-candidate,include-candidate,EEG-0343,included
+SCR-0484,known-in-corpus,include-candidate,include-candidate,EEG-0064,included
+SCR-0485,include-candidate,include-candidate,include-candidate,EEG-0230,included
+SCR-0486,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0487,exclude,include-candidate,include-candidate,EEG-0255,included
+SCR-0488,exclude,include-candidate,include-candidate,EEG-0218,included
+SCR-0489,exclude,include-candidate,include-candidate,EEG-0254,included
+SCR-0490,include-candidate,include-candidate,include-candidate,EEG-0332,included
+SCR-0491,include-candidate,include-candidate,include-candidate,EEG-0349,included
+SCR-0492,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0493,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0494,include-candidate,include-candidate,include-candidate,EEG-0275,included
+SCR-0495,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0496,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0497,include-candidate,include-candidate,include-candidate,EEG-0357,included
+SCR-0498,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0499,include-candidate,include-candidate,include-candidate,EEG-0265,included
+SCR-0500,include-candidate,include-candidate,include-candidate,EEG-0263,included
+SCR-0501,exclude,include-candidate,include-candidate,EEG-0008,included
+SCR-0502,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0503,include-candidate,include-candidate,include-candidate,EEG-0271,included
+SCR-0504,include-candidate,include-candidate,include-candidate,EEG-0299,included
+SCR-0505,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0506,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0507,include-candidate,include-candidate,include-candidate,EEG-0274,included
+SCR-0508,include-candidate,include-candidate,include-candidate,EEG-0217,included
+SCR-0509,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0510,include-candidate,include-candidate,include-candidate,EEG-0101,included
+SCR-0511,include-candidate,include-candidate,include-candidate,EEG-0300,included
+SCR-0512,include-candidate,include-candidate,include-candidate,EEG-0090,included
+SCR-0513,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0514,include-candidate,include-candidate,include-candidate,EEG-0106,included
+SCR-0515,exclude,include-candidate,include-candidate,EEG-0335,included
+SCR-0516,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0517,include-candidate,include-candidate,include-candidate,EEG-0225,included
+SCR-0518,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0519,include-candidate,include-candidate,include-candidate,EEG-0406,included
+SCR-0520,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,EEG-0314,included
+SCR-0521,exclude,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0522,include-candidate,include-candidate,include-candidate,EEG-0287,included
+SCR-0523,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0524,include-candidate,include-candidate,include-candidate,EEG-0277,included
+SCR-0525,include-candidate,include-candidate,include-candidate,EEG-0330,included
+SCR-0526,include-candidate,include-candidate,include-candidate,EEG-0245,included
+SCR-0527,include-candidate,include-candidate,include-candidate,EEG-0260,included
+SCR-0528,exclude,include-candidate,include-candidate,EEG-0258,included
+SCR-0529,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0530,include-candidate,include-candidate,include-candidate,EEG-0362,included
+SCR-0531,include-candidate,include-candidate,include-candidate,EEG-0320,included
+SCR-0532,include-candidate,include-candidate,include-candidate,EEG-0257,included
+SCR-0533,include-candidate,include-candidate,include-candidate,EEG-0348,included
+SCR-0534,include-candidate,include-candidate,include-candidate,EEG-0363,included
+SCR-0535,include-candidate,include-candidate,include-candidate,EEG-0421,included
+SCR-0536,exclude,include-candidate,include-candidate,EEG-0281,included
+SCR-0537,exclude,include-candidate,include-candidate,EEG-0226,included
+SCR-0538,include-candidate,include-candidate,include-candidate,EEG-0303,included
+SCR-0539,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0540,include-candidate,include-candidate,include-candidate,EEG-0243,included
+SCR-0541,include-candidate,include-candidate,include-candidate,EEG-0262,included
+SCR-0542,include-candidate,include-candidate,include-candidate,EEG-0261,included
+SCR-0543,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0544,include-candidate,include-candidate,include-candidate,EEG-0301,included
+SCR-0545,include-candidate,include-candidate,include-candidate,EEG-0309,included
+SCR-0546,exclude,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0547,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0548,include-candidate,include-candidate,include-candidate,EEG-0352,included
+SCR-0549,include-candidate,include-candidate,include-candidate,EEG-0297,included
+SCR-0550,include-candidate,include-candidate,include-candidate,EEG-0338,included
+SCR-0551,include-candidate,include-candidate,include-candidate,EEG-0120,included
+SCR-0552,include-candidate,include-candidate,include-candidate,EEG-0248,included
+SCR-0553,include-candidate,include-candidate,include-candidate,EEG-0323,included
+SCR-0554,include-candidate,include-candidate,include-candidate,EEG-0302,included
+SCR-0555,include-candidate,include-candidate,include-candidate,EEG-0317,included
+SCR-0556,include-candidate,include-candidate,include-candidate,EEG-0112,included
+SCR-0557,include-candidate,include-candidate,include-candidate,EEG-0237,included
+SCR-0558,include-candidate,include-candidate,include-candidate,EEG-0334,included
+SCR-0559,include-candidate,include-candidate,include-candidate,EEG-0091,included
+SCR-0560,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0561,include-candidate,include-candidate,include-candidate,EEG-0318,included
+SCR-0562,include-candidate,include-candidate,include-candidate,EEG-0350,included
+SCR-0563,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: excluded (not-eeg)
+SCR-0564,include-candidate,include-candidate,include-candidate,EEG-0339,included
+SCR-0565,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0566,exclude,include-candidate,include-candidate,EEG-0253,included
+SCR-0567,include-candidate,include-candidate,include-candidate,EEG-0290,included
+SCR-0568,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0569,include-candidate,include-candidate,include-candidate,EEG-0295,included
+SCR-0570,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: excluded (non-primary-study)
+SCR-0571,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0572,include-candidate,include-candidate,include-candidate,EEG-0231,included
+SCR-0573,known-in-corpus,include-candidate,include-candidate,EEG-0024,included
+SCR-0574,include-candidate,include-candidate,include-candidate,EEG-0337,included
+SCR-0575,known-in-corpus,include-candidate,include-candidate,EEG-0015,included
+SCR-0576,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0577,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0578,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0579,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0580,known-in-corpus,include-candidate,include-candidate,EEG-0016,included
+SCR-0581,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0582,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,EEG-0417,included
+SCR-0583,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0584,include-candidate,include-candidate,include-candidate,EEG-0246,included
+SCR-0585,include-candidate,include-candidate,include-candidate,EEG-0249,included
+SCR-0586,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0587,include-candidate,include-candidate,include-candidate,EEG-0329,included
+SCR-0588,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0589,include-candidate,include-candidate,include-candidate,EEG-0109,included
+SCR-0590,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (off-task)
+SCR-0591,include-candidate,include-candidate,include-candidate,EEG-0241,included
+SCR-0592,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0593,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0594,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0595,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0596,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0597,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0598,include-candidate,include-candidate,include-candidate,EEG-0409,included
+SCR-0599,include-candidate,include-candidate,include-candidate,EEG-0387,included
+SCR-0600,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0601,include-candidate,include-candidate,include-candidate,EEG-0373,included
+SCR-0602,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0603,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0604,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0605,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0606,include-candidate,include-candidate,include-candidate,EEG-0157,included
+SCR-0607,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0608,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0609,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0610,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0611,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0612,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0613,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0614,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0615,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0616,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0617,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0618,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0619,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0620,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0621,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0622,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0623,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0624,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0625,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0626,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0627,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0628,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0629,exclude,include-candidate,include-candidate,,not retrieved
+SCR-0630,include-candidate,include-candidate,include-candidate,EEG-0221,included
+SCR-0631,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0632,include-candidate,include-candidate,include-candidate,EEG-0394,included
+SCR-0633,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0634,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0635,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0636,include-candidate,include-candidate,include-candidate,EEG-0174,included
+SCR-0637,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0638,include-candidate,include-candidate,include-candidate,EEG-0367,included
+SCR-0639,include-candidate,include-candidate,include-candidate,EEG-0175,included
+SCR-0640,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0641,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0642,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0643,include-candidate,include-candidate,include-candidate,EEG-0176,included
+SCR-0644,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0645,include-candidate,include-candidate,include-candidate,EEG-0177,included
+SCR-0646,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0647,include-candidate,include-candidate,include-candidate,EEG-0391,included
+SCR-0648,include-candidate,include-candidate,include-candidate,EEG-0178,included
+SCR-0649,include-candidate,include-candidate,include-candidate,EEG-0179,included
+SCR-0650,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: excluded (insufficient-info)
+SCR-0651,include-candidate,include-candidate,include-candidate,EEG-0180,included
+SCR-0652,include-candidate,include-candidate,include-candidate,EEG-0181,included
+SCR-0653,include-candidate,include-candidate,include-candidate,EEG-0182,included
+SCR-0654,include-candidate,include-candidate,include-candidate,EEG-0183,included
+SCR-0655,include-candidate,include-candidate,include-candidate,EEG-0184,included
+SCR-0656,include-candidate,include-candidate,include-candidate,EEG-0185,included
+SCR-0657,include-candidate,include-candidate,include-candidate,EEG-0186,included
+SCR-0658,include-candidate,include-candidate,include-candidate,EEG-0187,included
+SCR-0659,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0660,include-candidate,include-candidate,include-candidate,EEG-0188,included
+SCR-0661,include-candidate,include-candidate,include-candidate,EEG-0189,included
+SCR-0662,include-candidate,include-candidate,include-candidate,EEG-0190,included
+SCR-0663,include-candidate,include-candidate,include-candidate,EEG-0191,included
+SCR-0664,known-in-corpus,include-candidate,include-candidate,EEG-0001,included
+SCR-0665,include-candidate,include-candidate,include-candidate,EEG-0192,included
+SCR-0666,known-in-corpus,include-candidate,include-candidate,EEG-0014,included
+SCR-0667,known-in-corpus,include-candidate,include-candidate,EEG-0050,included
+SCR-0668,include-candidate,include-candidate,include-candidate,EEG-0193,included
+SCR-0669,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0670,known-in-corpus,include-candidate,include-candidate,EEG-0006,included
+SCR-0671,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0672,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0673,include-candidate,include-candidate,include-candidate,EEG-0194,included
+SCR-0674,include-candidate,include-candidate,include-candidate,EEG-0195,included
+SCR-0675,include-candidate,include-candidate,include-candidate,EEG-0196,included
+SCR-0676,include-candidate,include-candidate,include-candidate,EEG-0197,included
+SCR-0677,include-candidate,include-candidate,include-candidate,EEG-0198,included
+SCR-0678,include-candidate,include-candidate,include-candidate,EEG-0199,included
+SCR-0679,include-candidate,include-candidate,include-candidate,EEG-0200,included
+SCR-0680,include-candidate,include-candidate,include-candidate,EEG-0201,included
+SCR-0681,include-candidate,include-candidate,include-candidate,EEG-0202,included
+SCR-0682,include-candidate,include-candidate,include-candidate,EEG-0203,included
+SCR-0683,include-candidate,include-candidate,include-candidate,EEG-0204,included
+SCR-0684,include-candidate,include-candidate,include-candidate,EEG-0205,included
+SCR-0685,include-candidate,include-candidate,include-candidate,EEG-0206,included
+SCR-0686,include-candidate,include-candidate,include-candidate,EEG-0207,included
+SCR-0687,include-candidate,include-candidate,include-candidate,EEG-0208,included
+SCR-0688,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: excluded (off-task)
+SCR-0689,include-candidate,include-candidate,include-candidate,EEG-0209,included
+SCR-0690,include-candidate,include-candidate,include-candidate,EEG-0210,included
+SCR-0691,include-candidate,include-candidate,include-candidate,EEG-0211,included
+SCR-0692,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0693,include-candidate,include-candidate,include-candidate,EEG-0212,included
+SCR-0694,include-candidate,include-candidate,include-candidate,EEG-0213,included
+SCR-0695,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0696,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0697,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0698,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0699,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0700,include-candidate,include-candidate,include-candidate,EEG-0133,included
+SCR-0701,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (insufficient-info)
+SCR-0702,known-in-corpus,include-candidate,include-candidate,EEG-0066,included
+SCR-0703,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0704,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0705,known-in-corpus,include-candidate,include-candidate,EEG-0087,included
+SCR-0706,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0707,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0708,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0709,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0710,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0711,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0712,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0713,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0714,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0715,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0716,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0717,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0718,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0719,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0720,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0721,include-candidate,include-candidate,include-candidate,EEG-0169,included
+SCR-0722,include-candidate,include-candidate,include-candidate,EEG-0130,included
+SCR-0723,include-candidate,include-candidate,include-candidate,EEG-0131,included
+SCR-0724,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0725,include-candidate,include-candidate,include-candidate,EEG-0375,included
+SCR-0726,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0727,include-candidate,include-candidate,include-candidate,EEG-0420,included
+SCR-0728,known-in-corpus,include-candidate,include-candidate,EEG-0068,included
+SCR-0729,include-candidate,include-candidate,include-candidate,EEG-0414,included
+SCR-0730,include-candidate,include-candidate,include-candidate,EEG-0390,included
+SCR-0731,include-candidate,include-candidate,include-candidate,EEG-0416,included
+SCR-0732,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0733,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0734,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0735,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (subject-dependent-only)
+SCR-0736,include-candidate,include-candidate,include-candidate,EEG-0115,included
+SCR-0737,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0738,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0739,known-in-corpus,include-candidate,include-candidate,EEG-0057,included
+SCR-0740,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0741,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0742,include-candidate,include-candidate,include-candidate,,post-freeze audit: excluded (no-subject-separation)
+SCR-0743,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0744,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0745,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0746,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0747,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0748,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0749,include-candidate,include-candidate,include-candidate,EEG-0110,included
+SCR-0750,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0751,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0752,exclude,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0753,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0754,known-in-corpus,include-candidate,include-candidate,EEG-0081,included
+SCR-0755,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,post-freeze audit: eligible (not synthesized)
+SCR-0756,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0757,include-candidate,include-candidate,include-candidate,EEG-0107,included
+SCR-0758,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0759,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0760,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0761,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0762,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0763,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0764,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0765,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0766,include-candidate,include-candidate,include-candidate,EEG-0437,included
+SCR-0767,known-in-corpus,include-candidate,include-candidate,,not retrieved
+SCR-0768,include-candidate,include-candidate,include-candidate,EEG-0372,included
+SCR-0769,include-candidate,exclude,exclude,,excluded at title/abstract
+SCR-0770,include-candidate,include-candidate,include-candidate,,not retrieved
+SCR-0771,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0772,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0773,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0774,include-candidate,include-candidate,include-candidate,,post-freeze audit: eligible (not synthesized)
+SCR-0775,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
+SCR-0776,exclude,exclude,exclude,,excluded at title/abstract
+SCR-0777,include-candidate,unclear-needs-fulltext,unclear-needs-fulltext,,not retrieved
