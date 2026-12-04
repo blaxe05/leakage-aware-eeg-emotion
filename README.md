@@ -34,8 +34,14 @@ release `neucom-r2-2026-12-05`. It adds a study-selection audit with a complete 
 (both database and other-methods columns), the accuracy of the language-model screening pass against
 independent human screening, a clearly labeled reconstruction of the screening instruction, and a
 sensitivity analysis for two studies removed without a recorded reason. The audit merged five
-duplicate study entries and removed two ineligible studies; **no pooled estimate changed**. Run the
+duplicate study entries and removed two ineligible studies; **no pooled estimate changed**.
+The 140 reports that had been retrieved but not assessed before the July 2026 extraction freeze were
+assessed in December 2026 (model-assisted, reviewed by the first author): 25 were excluded and 115 met
+the criteria but were not extracted or synthesized; they are listed in
+`data_and_code/02_screening/fulltext_audit_20261205.csv` within that folder. Run the
 package from `revisions/neucom-r2-2026-12-05/data_and_code/` following its `06_code/RUN.md`.
+The SHA-256 values in its `CHECKSUMS.sha256` refer to the files in the release asset
+`05_Supplementary_Data_and_Code.zip`; Git may normalize line endings in the repository copy.
 The top-level folders below hold the September 2026 (Revision 1) snapshot.
 
 ## Repository layout
@@ -71,8 +77,10 @@ python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\act
 pip install -r requirements.txt
 
 # 1. Recompute the meta-analysis from the frozen extraction sheet.
-#    Regenerates every file in 07_meta_analysis/ and prints the corpus counts
-#    (404 studies, 672 rows, 98 meta-eligible, 198 meta rows).
+#    Regenerates every file in 07_meta_analysis/ and prints the Revision 1 corpus counts
+#    (404 studies, 672 rows, 98 meta-eligible, 198 meta rows). For Revision 2 (397 studies,
+#    661 rows; same 98 meta-eligible studies and 198 rows), run the package in
+#    revisions/neucom-r2-2026-12-05/ as described in its data_and_code/06_code/RUN.md.
 python scripts/recompute_statistics_after_adjudication.py
 
 # 2. Regenerate the figures.
@@ -104,12 +112,16 @@ The repository preserves the independent audit and consensus-adjudication record
 screening and extraction (`03_screening/`, `04_extraction/reviewer_meta_extraction_review/`). Three
 records were removed from active analysis
 (`04_extraction/excluded_from_active_analysis_20260704.csv`): EEG-0041 and EEG-0096, and the duplicate
-EEG-0104 (a preprint superseded by its published version, EEG-0350).
+EEG-0104 (a preprint superseded by its published version, EEG-0350). The December 2026 audit found no
+recorded eligibility reason for removing EEG-0041 and EEG-0096; they remain outside the primary
+analysis, and a sensitivity analysis reinstating them is in
+`revisions/neucom-r2-2026-12-05/data_and_code/05_meta_analysis/sensitivity_unrecorded_exclusions_20261205.csv`.
 
 ## Citation
 
 See `CITATION.cff`. Please cite the paper; the volume/issue/pages/DOI will be added on acceptance.
-The frozen revision evaluated in the resubmission is tagged `neucom-r1-2026-09-06`.
+The Revision 2 package is tagged and released as `neucom-r2-2026-12-05`; the Revision 1 snapshot is
+tagged `neucom-r1-2026-09-06`.
 
 ## License
 
